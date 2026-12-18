@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EcoConnect Gold — Civic Hygiene AI App &amp; APK Download v3.3.1</title>
-  <meta name="description" content="EcoConnect Gold v3.3.1 — AI-verified civic hygiene Android app powered by Gemini 3.5. Clean streets, verify with 3-step AI scan, earn +25 PTS, and download the official EcoConnect APK." />
+  <title>EcoConnect Gold — Civic Hygiene AI App &amp; APK Download v3.5.0</title>
+  <meta name="description" content="EcoConnect Gold v3.5.0 — AI-verified civic hygiene Android app powered by Gemini 3.5. Clean streets, verify with 3-step AI scan, earn +25 PTS, and download the official EcoConnect APK." />
   <meta name="keywords" content="EcoConnect, Eco Connect, EcoConnect Gold, EcoConnect APK, Civic Hygiene App, Gemini AI Cleanup" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://ecoconnect-app.github.io/ecoconnect-gold/" />
-  <meta property="og:title" content="EcoConnect Gold v3.3.1 — Civic Hygiene AI App" />
-  <meta property="og:description" content="Turn street cleanup into AI-verified social action and real citizen rewards. Download EcoConnect Gold v3.3.1 APK." />
+  <meta property="og:title" content="EcoConnect Gold v3.5.0 — Civic Hygiene AI App" />
+  <meta property="og:description" content="Turn street cleanup into AI-verified social action and real citizen rewards. Download EcoConnect Gold v3.5.0 APK." />
   <meta property="og:url" content="https://ecoconnect-app.github.io/ecoconnect-gold/" />
   <meta property="og:type" content="website" />
   <script type="application/ld+json">
@@ -20,8 +20,8 @@
     "alternateName": ["EcoConnect", "Eco Connect"],
     "operatingSystem": "Android",
     "applicationCategory": "SocialNetworkingApplication",
-    "softwareVersion": "3.3.1",
-    "downloadUrl": "https://github.com/ecoconnect-app/ecoconnect-gold/releases/download/v3.3.1/app-debug.apk",
+    "softwareVersion": "3.5.0",
+    "downloadUrl": "https://github.com/ecoconnect-app/ecoconnect-gold/releases/download/v3.5.0/app-debug.apk",
     "author": { "@type": "Organization", "name": "EcoConnect" }
   }
   </script>
@@ -54,7 +54,7 @@
     };
   </script>
   <style>
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     body {
       background:
         radial-gradient(circle at 12% 10%, rgba(0, 229, 255, 0.20), transparent 40%),
@@ -67,277 +67,88 @@
       overflow-x: hidden;
     }
 
-    /* Fullscreen GTA6 Vice-Neon Parallax Canvas */
-    #bgAtmosphere {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Top Scroll Progress Neon Bar */
+    #bgAtmosphere { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
     #scrollProgress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
-      width: 0%;
-      z-index: 60;
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%; z-index: 60;
       background: linear-gradient(90deg, #00E5FF, #14F1D9, #FF2E93, #FBBF24);
-      box-shadow: 0 0 14px rgba(0, 229, 255, 0.85);
-      transition: width 0.12s linear;
+      box-shadow: 0 0 14px rgba(0, 229, 255, 0.85); transition: width 0.12s linear;
     }
-
-    /* Full Translucent Liquid Glass Navbar */
     .liquid-glass {
       background: linear-gradient(180deg, rgba(8, 20, 40, 0.68) 0%, rgba(4, 12, 26, 0.36) 100%);
-      backdrop-filter: saturate(220%) blur(32px);
-      -webkit-backdrop-filter: saturate(220%) blur(32px);
+      backdrop-filter: saturate(220%) blur(32px); -webkit-backdrop-filter: saturate(220%) blur(32px);
       border-bottom: 1px solid rgba(0, 229, 255, 0.24);
-      box-shadow:
-        0 10px 36px rgba(0, 0, 0, 0.45),
-        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      box-shadow: 0 10px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.28);
     }
-
-    /* Refractive Full Liquid Glass Surface + Diagonal Vice-Cyan Hover Sheen */
     .bento-card {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(
-        145deg,
-        rgba(255, 255, 255, 0.12) 0%,
-        rgba(0, 229, 255, 0.05) 38%,
-        rgba(8, 22, 44, 0.46) 72%,
-        rgba(255, 46, 147, 0.05) 100%
-      );
+      position: relative; overflow: hidden;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.12) 0%, rgba(0, 229, 255, 0.05) 38%, rgba(8, 22, 44, 0.46) 72%, rgba(255, 46, 147, 0.05) 100%);
       border: 1px solid rgba(255, 255, 255, 0.20);
-      backdrop-filter: saturate(220%) blur(30px);
-      -webkit-backdrop-filter: saturate(220%) blur(30px);
-      box-shadow:
-        0 22px 54px -14px rgba(0, 0, 0, 0.68),
-        inset 0 1px 0 rgba(255, 255, 255, 0.34),
-        inset 0 -1px 0 rgba(0, 229, 255, 0.14);
-      transition:
-        transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-        border-color 0.35s ease,
-        box-shadow 0.45s ease,
-        background 0.35s ease;
+      backdrop-filter: saturate(220%) blur(30px); -webkit-backdrop-filter: saturate(220%) blur(30px);
+      box-shadow: 0 22px 54px -14px rgba(0, 0, 0, 0.68), inset 0 1px 0 rgba(255, 255, 255, 0.34), inset 0 -1px 0 rgba(0, 229, 255, 0.14);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.45s ease, background 0.35s ease;
     }
     .bento-card::after {
-      content: "";
-      position: absolute;
-      top: -110%;
-      left: -135%;
-      width: 65%;
-      height: 320%;
-      background: linear-gradient(
-        105deg,
-        transparent,
-        rgba(0, 229, 255, 0.20),
-        rgba(255, 46, 147, 0.12),
-        transparent
-      );
-      transform: rotate(18deg);
-      transition: left 0.72s cubic-bezier(0.16, 1, 0.3, 1);
-      pointer-events: none;
+      content: ""; position: absolute; top: -110%; left: -135%; width: 65%; height: 320%;
+      background: linear-gradient(105deg, transparent, rgba(0, 229, 255, 0.20), rgba(255, 46, 147, 0.12), transparent);
+      transform: rotate(18deg); transition: left 0.72s cubic-bezier(0.16, 1, 0.3, 1); pointer-events: none;
     }
     .bento-card:hover {
-      transform: translateY(-7px) scale(1.012);
-      border-color: rgba(0, 229, 255, 0.68);
-      box-shadow:
-        0 28px 66px -14px rgba(0, 229, 255, 0.30),
-        0 0 28px rgba(255, 46, 147, 0.14),
-        inset 0 1px 0 rgba(255, 255, 255, 0.48),
-        inset 0 0 26px rgba(0, 229, 255, 0.08);
+      transform: translateY(-7px) scale(1.012); border-color: rgba(0, 229, 255, 0.68);
+      box-shadow: 0 28px 66px -14px rgba(0, 229, 255, 0.30), 0 0 28px rgba(255, 46, 147, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.48), inset 0 0 26px rgba(0, 229, 255, 0.08);
     }
-    .bento-card:hover::after {
-      left: 145%;
-    }
-
-    /* Translucent Liquid Glass Pill & Sub-Card */
+    .bento-card:hover::after { left: 145%; }
     .glass-pill {
       background: linear-gradient(135deg, rgba(0, 229, 255, 0.14) 0%, rgba(255, 46, 147, 0.07) 100%);
-      backdrop-filter: saturate(210%) blur(24px);
-      -webkit-backdrop-filter: saturate(210%) blur(24px);
-      border: 1px solid rgba(0, 229, 255, 0.35);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      backdrop-filter: saturate(210%) blur(24px); -webkit-backdrop-filter: saturate(210%) blur(24px);
+      border: 1px solid rgba(0, 229, 255, 0.35); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
     }
-
     .glass-subpanel {
       background: rgba(255, 255, 255, 0.055);
-      backdrop-filter: saturate(200%) blur(22px);
-      -webkit-backdrop-filter: saturate(200%) blur(22px);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      backdrop-filter: saturate(200%) blur(22px); -webkit-backdrop-filter: saturate(200%) blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.16); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
     }
-
-    /* Display Typography Gradients (Vice-Cyan + Aqua + Pink Highlight) */
-    .apple-hero-gradient {
-      background: linear-gradient(180deg, #FFFFFF 0%, #D8ECFF 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .aqua-sapphire-gradient {
-      background: linear-gradient(90deg, #00E5FF 0%, #14F1D9 42%, #38BDF8 72%, #FF6EC7 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    /* Custom Range Slider for Impact Calculator */
-    input[type="range"].glass-slider {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 100%;
-      height: 7px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.14);
-      outline: none;
-    }
-    input[type="range"].glass-slider::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #00E5FF, #FF2E93);
-      border: 2px solid #FFFFFF;
-      box-shadow: 0 0 16px rgba(0, 229, 255, 0.78);
-      cursor: pointer;
-    }
-
-    /* 3D Titanium Smartphone Mockup */
-    .phone-stage {
-      perspective: 1400px;
-    }
+    .apple-hero-gradient { background: linear-gradient(180deg, #FFFFFF 0%, #D8ECFF 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .aqua-sapphire-gradient { background: linear-gradient(90deg, #00E5FF 0%, #14F1D9 42%, #38BDF8 72%, #FF6EC7 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    input[type="range"].glass-slider { -webkit-appearance: none; appearance: none; width: 100%; height: 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.14); outline: none; }
+    input[type="range"].glass-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 50%; background: linear-gradient(135deg, #00E5FF, #FF2E93); border: 2px solid #FFFFFF; box-shadow: 0 0 16px rgba(0, 229, 255, 0.78); cursor: pointer; }
+    .phone-stage { perspective: 1400px; }
     .titanium-frame {
       background: linear-gradient(145deg, rgba(255, 255, 255, 0.24) 0%, rgba(15, 23, 42, 0.68) 45%, rgba(0, 229, 255, 0.22) 78%, rgba(255, 46, 147, 0.16) 100%);
-      backdrop-filter: blur(28px);
-      -webkit-backdrop-filter: blur(28px);
-      border-radius: 52px;
-      padding: 11px;
-      box-shadow:
-        0 0 0 1.5px rgba(0, 229, 255, 0.34),
-        0 40px 100px -15px rgba(0, 0, 0, 0.92),
-        0 0 95px -10px rgba(0, 229, 255, 0.34);
-      transform-style: preserve-3d;
-      transition: transform 0.25s ease-out;
+      backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); border-radius: 52px; padding: 11px;
+      box-shadow: 0 0 0 1.5px rgba(0, 229, 255, 0.34), 0 40px 100px -15px rgba(0, 0, 0, 0.92), 0 0 95px -10px rgba(0, 229, 255, 0.34);
+      transform-style: preserve-3d; transition: transform 0.25s ease-out;
     }
-    .phone-screen {
-      background: #030916;
-      border-radius: 42px;
-      overflow: hidden;
-      position: relative;
-    }
-
+    .phone-screen { background: #030916; border-radius: 42px; overflow: hidden; position: relative; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-    @keyframes laserSweep {
-      0%, 100% { top: 8%; opacity: 0.85; }
-      50% { top: 88%; opacity: 1; }
-    }
+    @keyframes laserSweep { 0%, 100% { top: 8%; opacity: 0.85; } 50% { top: 88%; opacity: 1; } }
     .laser-bar { animation: laserSweep 1.8s ease-in-out infinite; }
-
-    @keyframes reelProgress {
-      0% { width: 0%; }
-      100% { width: 100%; }
-    }
+    @keyframes reelProgress { 0% { width: 0%; } 100% { width: 100%; } }
     .reel-progress-anim { animation: reelProgress 8s linear infinite; }
-
-    @keyframes heartPop {
-      0% { transform: scale(0.3); opacity: 0; }
-      40% { transform: scale(1.25); opacity: 1; }
-      80% { transform: scale(0.95); opacity: 1; }
-      100% { transform: scale(1.3); opacity: 0; }
-    }
+    @keyframes heartPop { 0% { transform: scale(0.3); opacity: 0; } 40% { transform: scale(1.25); opacity: 1; } 80% { transform: scale(0.95); opacity: 1; } 100% { transform: scale(1.3); opacity: 0; } }
     .heart-burst-anim { animation: heartPop 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-
-    @keyframes giftWobble {
-      0%, 100% { transform: rotate(-6deg) scale(1); }
-      50% { transform: rotate(6deg) scale(1.06); }
-    }
+    @keyframes giftWobble { 0%, 100% { transform: rotate(-6deg) scale(1); } 50% { transform: rotate(6deg) scale(1.06); } }
     .gift-wobble { animation: giftWobble 0.6s ease-in-out infinite; }
-
-    /* ======================================================
-       UPGRADED GTA6 KINETIC SWIPE-UP / SCROLL-REVEAL ENGINE
-       ====================================================== */
-    .reveal {
-      opacity: 0;
-      transform: translate3d(0, 62px, 0) scale(0.95);
-      filter: blur(8px);
-      transition:
-        opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
-        transform 0.9s cubic-bezier(0.16, 1, 0.3, 1),
-        filter 0.78s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: transform, opacity, filter;
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translate3d(0, 0, 0) scale(1);
-      filter: blur(0px);
-    }
-
-    /* Staggered child swipe-up inside revealed grids */
-    .reveal-stagger > * {
-      opacity: 0;
-      transform: translate3d(0, 44px, 0) scale(0.96);
-      filter: blur(6px);
-      transition:
-        opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
-        transform 0.82s cubic-bezier(0.16, 1, 0.3, 1),
-        filter 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .reveal-stagger.visible > * {
-      opacity: 1;
-      transform: translate3d(0, 0, 0) scale(1);
-      filter: blur(0px);
-    }
+    .reveal { opacity: 0; transform: translate3d(0, 62px, 0) scale(0.95); filter: blur(8px); transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), filter 0.78s cubic-bezier(0.16, 1, 0.3, 1); will-change: transform, opacity, filter; }
+    .reveal.visible { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0px); }
+    .reveal-stagger > * { opacity: 0; transform: translate3d(0, 44px, 0) scale(0.96); filter: blur(6px); transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.82s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal-stagger.visible > * { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0px); }
     .reveal-stagger.visible > *:nth-child(1) { transition-delay: 0.06s; }
     .reveal-stagger.visible > *:nth-child(2) { transition-delay: 0.16s; }
     .reveal-stagger.visible > *:nth-child(3) { transition-delay: 0.26s; }
     .reveal-stagger.visible > *:nth-child(4) { transition-delay: 0.36s; }
-
-    /* Hero Immediate Swipe-Up Entrance */
-    .hero-enter {
-      animation: heroSwipeUp 0.95s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-    .hero-enter-delay {
-      animation: heroSwipeUp 1.05s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
-    }
-    @keyframes heroSwipeUp {
-      0% { opacity: 0; transform: translate3d(0, 48px, 0) scale(0.96); filter: blur(8px); }
-      100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0px); }
-    }
-
-    /* Swipe-Up Hint Pulse */
-    @keyframes swipeBounce {
-      0%, 100% { transform: translateY(0); opacity: 0.7; }
-      50% { transform: translateY(-7px); opacity: 1; }
-    }
+    .hero-enter { animation: heroSwipeUp 0.95s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .hero-enter-delay { animation: heroSwipeUp 1.05s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both; }
+    @keyframes heroSwipeUp { 0% { opacity: 0; transform: translate3d(0, 48px, 0) scale(0.96); filter: blur(8px); } 100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0px); } }
+    @keyframes swipeBounce { 0%, 100% { transform: translateY(0); opacity: 0.7; } 50% { transform: translateY(-7px); opacity: 1; } }
     .swipe-hint-anim { animation: swipeBounce 1.8s ease-in-out infinite; }
-
-    /* Back-to-Top Floating Glass Pill */
-    #backToTop {
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(24px) scale(0.9);
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    #backToTop.show {
-      opacity: 1;
-      pointer-events: auto;
-      transform: translateY(0) scale(1);
-    }
+    #backToTop { opacity: 0; pointer-events: none; transform: translateY(24px) scale(0.9); transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    #backToTop.show { opacity: 1; pointer-events: auto; transform: translateY(0) scale(1); }
   </style>
 </head>
 <body class="antialiased selection:bg-cyan-300 selection:text-black">
 
-  <!-- Top Scroll Progress Bar -->
   <div id="scrollProgress"></div>
-
-  <!-- Fullscreen GTA6 Vice-Neon Parallax Background Canvas -->
   <canvas id="bgAtmosphere"></canvas>
 
   <!-- 1. LIQUID GLASS STICKY NAVBAR -->
@@ -349,39 +160,35 @@
         </div>
         <div class="flex items-baseline gap-2">
           <span class="font-display font-extrabold text-lg tracking-tight text-white">EcoConnect</span>
-          <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-300/40">Gold v3.3.1</span>
+          <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-300/40">Gold v3.5.0</span>
         </div>
       </a>
 
       <nav class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-200">
         <a href="#overview" class="hover:text-cyan-300 transition-colors">Simulator</a>
         <a href="#features" class="hover:text-cyan-300 transition-colors">Bento Specs</a>
-        <a href="#whats-new" class="hover:text-cyan-300 transition-colors">v3.3.1 OTA</a>
+        <a href="#whats-new" class="hover:text-cyan-300 transition-colors">v3.5.0 OTA</a>
         <a href="#impact-calc" class="hover:text-cyan-300 transition-colors">Impact Calc</a>
         <a href="#rewards" class="hover:text-cyan-300 transition-colors">QR &amp; Refer</a>
         <a href="#apk-specs" class="hover:text-cyan-300 transition-colors">Install APK</a>
       </nav>
 
       <div class="flex items-center gap-3">
-        <a href="#rewards" class="hidden sm:inline-flex text-xs font-semibold text-amber-300 hover:text-amber-200 transition-colors">
-          Refer +15 PTS
-        </a>
+        <a href="#rewards" class="hidden sm:inline-flex text-xs font-semibold text-amber-300 hover:text-amber-200 transition-colors">Refer +15 PTS</a>
         <button onclick="openDownloadModal()" class="px-4 py-2 rounded-full bg-gradient-to-r from-cyan-300 via-teal-300 to-sky-400 hover:brightness-110 text-black font-extrabold text-xs tracking-tight transition-all shadow-lg shadow-cyan-400/35 active:scale-95">
-          Download v3.3.1
+          Download v3.5.0
         </button>
       </div>
     </div>
   </header>
 
-  <!-- 2. FLAGSHIP HERO SECTION WITH FULL PLAYABLE MINI-APP SIMULATOR -->
+  <!-- 2. FLAGSHIP HERO SECTION -->
   <section id="overview" class="relative z-10 pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-
-      <!-- Left Column -->
       <div class="lg:col-span-7 text-center lg:text-left space-y-6 hero-enter">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-pill text-xs font-semibold text-cyan-300">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span>Flagship Release • v3.3.1 Live OTA • Gemini 3.5 AI</span>
+          <span>Flagship Release • v3.5.0 Live OTA • Gemini 3.5 AI</span>
         </div>
 
         <h1 class="text-4xl sm:text-6xl lg:text-[64px] font-black tracking-tight leading-[1.04] apple-hero-gradient">
@@ -390,7 +197,7 @@
         </h1>
 
         <p class="text-base sm:text-lg text-slate-200/90 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-          Experience <span class="text-white font-semibold">EcoConnect Gold v3.3.1</span> inside our live interactive phone simulator before installing. Test 3-step <span class="text-white font-semibold">Gemini 3.5 Forensic Verification</span>, 1080p 60fps EcoClips, Multimedia DMs with Popup Video &amp; Gallery Save, Municipal Dispatch, and instant UPI rewards.
+          Experience <span class="text-white font-semibold">EcoConnect Gold v3.5.0</span> inside our live interactive phone simulator before installing. Test 3-step <span class="text-white font-semibold">Gemini 3.5 Forensic Verification</span>, 1080p 60fps EcoClips, in-app calling &amp; Multimedia DMs, Municipal Dispatch, and instant UPI rewards.
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -398,7 +205,7 @@
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
             </svg>
-            Download APK (v3.3.1)
+            Download APK (v3.5.0)
           </button>
 
           <button onclick="focusLivePhone()" class="w-full sm:w-auto px-7 py-4 rounded-full glass-pill hover:bg-white/[0.16] text-white font-semibold text-sm flex items-center justify-center gap-2 transition-all hover:scale-[1.02]">
@@ -418,37 +225,27 @@
         </div>
       </div>
 
-      <!-- Right Column: Full Playable EcoConnect Mini-App Simulator -->
+      <!-- Right Column: Simulator -->
       <div id="livePhoneStage" class="lg:col-span-5 flex flex-col items-center phone-stage hero-enter-delay">
         <div class="mb-3 flex items-center gap-2 glass-pill rounded-full px-3.5 py-1.5">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
           <span class="text-[11px] font-bold text-white">Live App Simulator</span>
           <span class="text-white/30">|</span>
-          <button id="tiltToggleBtn" onclick="togglePhoneTilt()" class="text-[10px] font-bold text-cyan-300 hover:text-cyan-200 transition-colors">
-            3D Tilt: ON
-          </button>
+          <button id="tiltToggleBtn" onclick="togglePhoneTilt()" class="text-[10px] font-bold text-cyan-300 hover:text-cyan-200 transition-colors">3D Tilt: ON</button>
           <span class="text-white/30">|</span>
-          <button onclick="resetMiniApp()" class="text-[10px] font-bold text-amber-300 hover:text-amber-200 transition-colors">
-            Reset Demo
-          </button>
+          <button onclick="resetMiniApp()" class="text-[10px] font-bold text-amber-300 hover:text-amber-200 transition-colors">Reset Demo</button>
         </div>
 
         <div id="phoneTiltCard" class="titanium-frame w-[328px] sm:w-[354px]">
           <div class="phone-screen h-[660px] flex flex-col justify-between border border-white/20 select-none">
-
-            <!-- Top Android Status Bar -->
             <div class="px-5 pt-2.5 pb-1.5 flex items-center justify-between bg-[#030916] z-20">
               <span class="text-[10px] font-bold text-white">9:41</span>
               <div class="w-24 h-4 rounded-full bg-black border border-white/15 flex items-center justify-end px-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-cyan-300 animate-pulse"></span>
               </div>
-              <div class="flex items-center gap-1 text-[9px] text-slate-300 font-bold">
-                <span>5G</span>
-                <span class="text-emerald-400">100%</span>
-              </div>
+              <div class="flex items-center gap-1 text-[9px] text-slate-300 font-bold"><span>5G</span><span class="text-emerald-400">100%</span></div>
             </div>
 
-            <!-- Persistent EcoConnect Top App Header -->
             <div class="px-3 py-2 bg-[#030916] border-b border-white/[0.08] flex items-center justify-between z-20">
               <button onclick="switchPhoneTab(4)" class="flex items-center gap-1.5 text-left group">
                 <div class="w-7 h-7 rounded-full bg-gradient-to-tr from-pink-500 to-cyan-300 p-[1.5px]">
@@ -467,13 +264,10 @@
                 <button onclick="switchPhoneTab(3)" class="px-2 py-1 rounded-xl bg-white/[0.07] border border-amber-400/35 text-amber-300 font-black text-[9px] hover:scale-105 transition-transform">
                   <span id="simPointsBadge">120</span> PTS
                 </button>
-                <button onclick="openPhoneOverlay('dms')" title="Direct Messages" class="w-6 h-6 rounded-full bg-white/[0.1] text-cyan-300 flex items-center justify-center text-[10px] hover:bg-cyan-300 hover:text-black transition-colors">
-                  ✉
-                </button>
+                <button onclick="openPhoneOverlay('dms')" title="Direct Messages" class="w-6 h-6 rounded-full bg-white/[0.1] text-cyan-300 flex items-center justify-center text-[10px] hover:bg-cyan-300 hover:text-black transition-colors">✉</button>
               </div>
             </div>
 
-            <!-- In-App Top Banner Toast -->
             <div id="simTopToast" class="hidden mx-2.5 mt-1.5 px-3 py-2 rounded-2xl bg-[#071324]/95 border border-cyan-300 shadow-lg z-30 flex items-center justify-between gap-2">
               <div class="flex items-center gap-2 min-w-0">
                 <span id="simToastIcon" class="text-sm">⚡</span>
@@ -485,51 +279,29 @@
               <button onclick="hideSimToast()" class="text-[10px] text-slate-400 hover:text-white font-bold">✕</button>
             </div>
 
-            <!-- Main Scrollable Viewport Inside Phone -->
             <div id="phoneScreenContent" class="flex-1 overflow-y-auto no-scrollbar relative bg-[#030916]"></div>
-
-            <!-- Full-Screen In-Phone Overlay Modal -->
             <div id="phoneOverlayModal" class="hidden absolute inset-0 top-7 bg-[#030916]/95 backdrop-blur-md z-30 flex flex-col p-3.5 overflow-y-auto no-scrollbar"></div>
 
-            <!-- Bottom 5-Tab Navigation Bar -->
             <div class="px-2 py-2 bg-gradient-to-t from-[#030916] to-[#071324] border-t border-cyan-400/25 z-20">
               <div class="grid grid-cols-5 gap-0.5 items-center">
-                <button onclick="switchPhoneTab(0)" id="ptab-0" class="phone-tab flex flex-col items-center py-1 rounded-xl text-cyan-300 transition-all">
-                  <span class="text-xs leading-none">🏠</span>
-                  <span id="navLbl-0" class="text-[8.5px] font-bold mt-0.5">Home</span>
-                </button>
-                <button onclick="switchPhoneTab(1)" id="ptab-1" class="phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all">
-                  <span class="text-xs leading-none">🎬</span>
-                  <span id="navLbl-1" class="text-[8.5px] font-medium mt-0.5">Clips</span>
-                </button>
-                <button onclick="switchPhoneTab(2)" id="ptab-2" class="phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all">
-                  <span class="text-xs leading-none">🤖</span>
-                  <span id="navLbl-2" class="text-[8.5px] font-medium mt-0.5">Help</span>
-                </button>
-                <button onclick="switchPhoneTab(3)" id="ptab-3" class="phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all">
-                  <span class="text-xs leading-none">🏆</span>
-                  <span id="navLbl-3" class="text-[8.5px] font-medium mt-0.5">Rewards</span>
-                </button>
-                <button onclick="switchPhoneTab(4)" id="ptab-4" class="phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all">
-                  <span class="text-xs leading-none">👤</span>
-                  <span id="navLbl-4" class="text-[8.5px] font-medium mt-0.5">Profile</span>
-                </button>
+                <button onclick="switchPhoneTab(0)" id="ptab-0" class="phone-tab flex flex-col items-center py-1 rounded-xl text-cyan-300 transition-all"><span class="text-xs leading-none">🏠</span><span id="navLbl-0" class="text-[8.5px] font-bold mt-0.5">Home</span></button>
+                <button onclick="switchPhoneTab(1)" id="ptab-1" class="phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all"><span class="text-xs leading-none">🎬</span><span id="navLbl-1" class="text-[8.5px] font-medium mt-0.5">Clips</span></button>
+                <button onclick="switchPhoneTab(2)" id="ptab-2" class="phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all"><span class="text-xs leading-none">🤖</span><span id="navLbl-2" class="text-[8.5px] font-medium mt-0.5">Help</span></button>
+                <button onclick="switchPhoneTab(3)" id="ptab-3" class="phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all"><span class="text-xs leading-none">🏆</span><span id="navLbl-3" class="text-[8.5px] font-medium mt-0.5">Rewards</span></button>
+                <button onclick="switchPhoneTab(4)" id="ptab-4" class="phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all"><span class="text-xs leading-none">👤</span><span id="navLbl-4" class="text-[8.5px] font-medium mt-0.5">Profile</span></button>
               </div>
             </div>
-
           </div>
         </div>
         <p class="text-[11px] text-slate-300 mt-3 text-center max-w-xs">
-          Try <strong class="text-cyan-300">Upload Evidence</strong>, tap <strong class="text-sky-300">✉ DMs</strong> for the new Video Popup, double-tap <strong class="text-pink-400">Clips</strong>, or chat with <strong class="text-emerald-300">Help AI</strong>.
+          Try <strong class="text-cyan-300">Upload Evidence</strong>, tap <strong class="text-sky-300">✉ DMs</strong> for the Video Popup, double-tap <strong class="text-pink-400">Clips</strong>, or chat with <strong class="text-emerald-300">Help AI</strong>.
         </p>
       </div>
     </div>
 
-    <!-- Swipe-Up Explore Hint -->
     <div class="mt-10 flex justify-center">
       <a href="#features" class="swipe-hint-anim inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-pill text-[11px] font-bold text-cyan-200 hover:text-white transition-colors">
-        <span>Swipe Up to Explore Features</span>
-        <span class="text-pink-400">↑</span>
+        <span>Swipe Up to Explore Features</span><span class="text-pink-400">↑</span>
       </a>
     </div>
   </section>
@@ -538,76 +310,41 @@
   <section id="features" class="relative z-10 py-20 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
     <div class="text-center max-w-3xl mx-auto mb-16 reveal">
       <p class="text-xs font-bold uppercase tracking-[0.22em] text-cyan-300 mb-3">Engineered for Civic Impact</p>
-      <h2 class="text-3xl sm:text-5xl font-black tracking-tight apple-hero-gradient">
-        Every pixel built to turn action into proof.
-      </h2>
+      <h2 class="text-3xl sm:text-5xl font-black tracking-tight apple-hero-gradient">Every pixel built to turn action into proof.</h2>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-12 gap-6 reveal-stagger">
       <div class="md:col-span-7 bento-card rounded-[28px] p-7 sm:p-9 flex flex-col justify-between">
         <div class="space-y-3">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-[11px] font-bold text-cyan-300">
-            ✦ Neural Forensic Vision
-          </div>
-          <h3 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-            Gemini 3.5 AI blocks fake &amp; synthetic uploads automatically.
-          </h3>
-          <p class="text-sm text-slate-200/90 leading-relaxed">
-            Our multimodal forensic scanner inspects sequential Before, Cleaning, and After frames—rejecting Sora/Veo AI videos, stock watermarks, and screen recordings while rewarding genuine street cleanups with <span class="text-emerald-300 font-bold">+25 PTS</span>.
-          </p>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-[11px] font-bold text-cyan-300">✦ Neural Forensic Vision</div>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Gemini 3.5 AI blocks fake &amp; synthetic uploads automatically.</h3>
+          <p class="text-sm text-slate-200/90 leading-relaxed">Our multimodal forensic scanner inspects sequential Before, Cleaning, and After frames—rejecting Sora/Veo AI videos, stock watermarks, and screen recordings while rewarding genuine street cleanups with <span class="text-emerald-300 font-bold">+25 PTS</span>.</p>
         </div>
-
         <div class="mt-8 grid grid-cols-3 gap-3">
-          <div class="rounded-2xl glass-subpanel p-3.5 text-center">
-            <div class="text-lg font-black text-cyan-300">1440px</div>
-            <div class="text-[11px] text-slate-200 mt-0.5">HD Photo Proof</div>
-          </div>
-          <div class="rounded-2xl glass-subpanel p-3.5 text-center">
-            <div class="text-lg font-black text-emerald-300">0 PTS</div>
-            <div class="text-[11px] text-slate-200 mt-0.5">Fake Media Flag</div>
-          </div>
-          <div class="rounded-2xl glass-subpanel p-3.5 text-center">
-            <div class="text-lg font-black text-amber-300">&lt; 2s</div>
-            <div class="text-[11px] text-slate-200 mt-0.5">Live Laser Audit</div>
-          </div>
+          <div class="rounded-2xl glass-subpanel p-3.5 text-center"><div class="text-lg font-black text-cyan-300">1080p</div><div class="text-[11px] text-slate-200 mt-0.5">HD Photo Proof</div></div>
+          <div class="rounded-2xl glass-subpanel p-3.5 text-center"><div class="text-lg font-black text-emerald-300">0 PTS</div><div class="text-[11px] text-slate-200 mt-0.5">Fake Media Flag</div></div>
+          <div class="rounded-2xl glass-subpanel p-3.5 text-center"><div class="text-lg font-black text-amber-300">&lt; 2s</div><div class="text-[11px] text-slate-200 mt-0.5">Live Laser Audit</div></div>
         </div>
       </div>
 
       <div class="md:col-span-5 bento-card rounded-[28px] p-7 sm:p-9 flex flex-col justify-between">
         <div class="space-y-3">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-[11px] font-bold text-pink-300">
-            ▶ 1080p 60fps Engine
-          </div>
-          <h3 class="text-2xl font-extrabold text-white tracking-tight">
-            EcoClips Reels. Zero lag on any device.
-          </h3>
-          <p class="text-sm text-slate-200/90 leading-relaxed">
-            Hardware-accelerated Media3 ExoPlayer with instant cloud streaming, double-tap heart burst animations, and real-time community comments.
-          </p>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-[11px] font-bold text-pink-300">▶ 1080p 60fps Engine</div>
+          <h3 class="text-2xl font-extrabold text-white tracking-tight">EcoClips Reels. Zero lag on any device.</h3>
+          <p class="text-sm text-slate-200/90 leading-relaxed">Hardware-accelerated Media3 ExoPlayer with instant cloud streaming, double-tap heart burst animations, and real-time community comments.</p>
         </div>
-
         <div class="mt-8 rounded-2xl glass-subpanel p-4 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-bold text-white">Video Cleanup Reward</div>
-            <div class="text-[11px] text-cyan-200">Verified 60fps MP4 upload</div>
-          </div>
+          <div><div class="text-xs font-bold text-white">Video Cleanup Reward</div><div class="text-[11px] text-cyan-200">Verified 60fps MP4 upload</div></div>
           <span class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-cyan-300 to-pink-400 text-black font-black text-xs">+20 PTS</span>
         </div>
       </div>
 
       <div class="md:col-span-5 bento-card rounded-[28px] p-7 sm:p-9 flex flex-col justify-between">
         <div class="space-y-3">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-[11px] font-bold text-sky-300">
-            🏛 Direct Municipal Hub
-          </div>
-          <h3 class="text-2xl font-extrabold text-white tracking-tight">
-            Escalate heavy dumps with real media.
-          </h3>
-          <p class="text-sm text-slate-200/90 leading-relaxed">
-            Attach actual cleanup photos &amp; videos directly to WhatsApp officers, launch 1912 Helpline calls, offline SMS, or the Swachhata Govt Portal.
-          </p>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-[11px] font-bold text-sky-300">🏛 Direct Municipal Hub</div>
+          <h3 class="text-2xl font-extrabold text-white tracking-tight">Escalate heavy dumps with real media.</h3>
+          <p class="text-sm text-slate-200/90 leading-relaxed">Attach actual cleanup photos &amp; videos directly to WhatsApp officers, launch 1912 Helpline calls, offline SMS, or the Swachhata Govt Portal.</p>
         </div>
-
         <div class="mt-7 flex flex-wrap gap-2">
           <span class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold text-emerald-300">📞 1912 Call</span>
           <span class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold text-cyan-300">💬 WhatsApp Media</span>
@@ -617,208 +354,119 @@
 
       <div class="md:col-span-7 bento-card rounded-[28px] p-7 sm:p-9 flex flex-col justify-between">
         <div class="space-y-3">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-[11px] font-bold text-emerald-300">
-            🤖 Multilingual Eco Help AI
-          </div>
-          <h3 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-            Speaks English, Telugu, Hindi &amp; Tamil natively.
-          </h3>
-          <p class="text-sm text-slate-200/90 leading-relaxed">
-            Built-in conversational assistant with persistent cloud chat history helps citizens segregate waste, locate recycling centers, and file civic complaints effortlessly.
-          </p>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-[11px] font-bold text-emerald-300">🤖 Multilingual Eco Help AI</div>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Speaks English, Telugu, Hindi &amp; Tamil natively.</h3>
+          <p class="text-sm text-slate-200/90 leading-relaxed">Built-in conversational assistant with persistent cloud chat history helps citizens segregate waste, locate recycling centers, and file civic complaints effortlessly.</p>
         </div>
-
         <div class="mt-7 rounded-2xl glass-subpanel p-4 space-y-2">
-          <div class="flex justify-end">
-            <span class="px-3 py-1.5 rounded-2xl bg-indigo-500/80 text-white text-xs font-medium">Plastic waste ekkada recycle cheyali?</span>
-          </div>
-          <div class="flex justify-start">
-            <span class="px-3 py-1.5 rounded-2xl bg-white/[0.08] border border-cyan-300/35 text-cyan-200 text-xs">Eco AI: Dry plastic bottles clean chesi nearest Dry Resource Center lo ivvandi — upload chesthe +25 PTS vasthayi!</span>
-          </div>
+          <div class="flex justify-end"><span class="px-3 py-1.5 rounded-2xl bg-indigo-500/80 text-white text-xs font-medium">Plastic waste ekkada recycle cheyali?</span></div>
+          <div class="flex justify-start"><span class="px-3 py-1.5 rounded-2xl bg-white/[0.08] border border-cyan-300/35 text-cyan-200 text-xs">Eco AI: Dry plastic bottles clean chesi nearest Dry Resource Center lo ivvandi — upload chesthe +25 PTS vasthayi!</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 3B. v3.3.1 UPGRADES & LIVE GITHUB RELEASE STATUS -->
+  <!-- 3B. v3.5.0 UPGRADES & LIVE GITHUB RELEASE STATUS -->
   <section id="whats-new" class="relative z-10 py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
       <div>
-        <p class="text-xs font-bold uppercase tracking-[0.22em] text-emerald-300 mb-2">Production Release • v3.3.1</p>
-        <h2 class="text-3xl sm:text-4xl font-black tracking-tight apple-hero-gradient">
-          Upgraded DMs, Instant Sharing &amp; Live OTA Updates.
-        </h2>
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-emerald-300 mb-2">Production Release • v3.5.0</p>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight apple-hero-gradient">In-App Calling, 1080p HD &amp; Live OTA Updates.</h2>
       </div>
       <div class="flex items-center gap-2.5">
-        <button onclick="checkLiveGithubRelease()" class="px-4 py-2.5 rounded-full glass-pill hover:bg-white/[0.16] text-xs font-bold text-cyan-300 transition-all">
-          🔄 Check Live GitHub Tag
-        </button>
-        <span id="githubLiveBadge" class="text-xs font-semibold text-slate-300">Latest: v3.3.1</span>
+        <button onclick="checkLiveGithubRelease()" class="px-4 py-2.5 rounded-full glass-pill hover:bg-white/[0.16] text-xs font-bold text-cyan-300 transition-all">🔄 Check Live GitHub Tag</button>
+        <span id="githubLiveBadge" class="text-xs font-semibold text-slate-300">Latest: v3.5.0</span>
       </div>
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal-stagger">
       <div class="bento-card rounded-[24px] p-6 space-y-2.5">
+        <div class="w-10 h-10 rounded-2xl glass-pill flex items-center justify-center text-lg">📞</div>
+        <h3 class="text-base font-extrabold text-white">In-App Voice Calling</h3>
+        <p class="text-xs text-slate-200/90 leading-relaxed">Numberless voice calls inside EcoConnect with live waveform, mute, speaker, and call logs.</p>
+      </div>
+      <div class="bento-card rounded-[24px] p-6 space-y-2.5">
         <div class="w-10 h-10 rounded-2xl glass-pill flex items-center justify-center text-lg">🎥</div>
         <h3 class="text-base font-extrabold text-white">Large DM Video Popup</h3>
-        <p class="text-xs text-slate-200/90 leading-relaxed">
-          Tap any video in Direct Messages to open a dedicated large popup player with one-tap <span class="text-cyan-300 font-semibold">Save to Gallery</span>.
-        </p>
+        <p class="text-xs text-slate-200/90 leading-relaxed">Tap any video in Direct Messages to open a dedicated popup player with one-tap <span class="text-cyan-300 font-semibold">Save to Gallery</span>.</p>
       </div>
-
-      <div class="bento-card rounded-[24px] p-6 space-y-2.5">
-        <div class="w-10 h-10 rounded-2xl glass-pill flex items-center justify-center text-lg">⚡</div>
-        <h3 class="text-base font-extrabold text-white">Zero-Lag Media Share</h3>
-        <p class="text-xs text-slate-200/90 leading-relaxed">
-          Background I/O caching prepares photos and video clips smoothly so tapping <span class="text-sky-300 font-semibold">Share</span> opens WhatsApp &amp; apps instantly.
-        </p>
-      </div>
-
       <div class="bento-card rounded-[24px] p-6 space-y-2.5">
         <div class="w-10 h-10 rounded-2xl glass-pill flex items-center justify-center text-lg">🔔</div>
         <h3 class="text-base font-extrabold text-white">App-Icon Alerts &amp; Back</h3>
-        <p class="text-xs text-slate-200/90 leading-relaxed">
-          Branded EcoConnect notification badges plus smart step-by-step Back navigation across overlays, chats, and tabs.
-        </p>
+        <p class="text-xs text-slate-200/90 leading-relaxed">Branded EcoConnect notification badges plus smart step-by-step Back navigation across tabs.</p>
       </div>
-
       <div class="bento-card rounded-[24px] p-6 space-y-2.5">
         <div class="w-10 h-10 rounded-2xl glass-pill flex items-center justify-center text-lg">🚀</div>
         <h3 class="text-base font-extrabold text-white">In-App OTA Auto-Updater</h3>
-        <p class="text-xs text-slate-200/90 leading-relaxed">
-          Automatically detects newer GitHub releases like <span class="text-emerald-300 font-semibold">v3.3.1+</span> and prompts users with one-tap update.
-        </p>
+        <p class="text-xs text-slate-200/90 leading-relaxed">Checks <span class="text-emerald-300 font-semibold">v3.5.0</span> GitHub releases &amp; Firestore fallback for direct in-app updates.</p>
       </div>
     </div>
   </section>
 
-  <!-- 3C. INTERACTIVE CIVIC IMPACT & REWARDS CALCULATOR -->
+  <!-- 3C. IMPACT CALCULATOR -->
   <section id="impact-calc" class="relative z-10 py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto reveal">
     <div class="bento-card rounded-[32px] p-7 sm:p-10">
       <div class="flex flex-col lg:flex-row gap-8 items-center">
         <div class="lg:w-1/2 space-y-5">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-xs font-bold text-cyan-300">
-            📊 Interactive Civic Rewards Estimator
-          </div>
-          <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight">
-            Calculate your monthly <span class="aqua-sapphire-gradient">Eco Impact &amp; UPI Cash.</span>
-          </h2>
-          <p class="text-xs sm:text-sm text-slate-200/90 leading-relaxed">
-            Slide your monthly verified cleanups (+25 PTS each) and friend referrals (+15 PTS each) to preview your total Civic Points, estimated plastic cleared, and redeemable UPI payout.
-          </p>
-
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-xs font-bold text-cyan-300">📊 Interactive Civic Rewards Estimator</div>
+          <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight">Calculate your monthly <span class="aqua-sapphire-gradient">Eco Impact &amp; UPI Cash.</span></h2>
+          <p class="text-xs sm:text-sm text-slate-200/90 leading-relaxed">Slide your monthly verified cleanups (+25 PTS each) and friend referrals (+15 PTS each) to preview your total Civic Points, estimated plastic cleared, and redeemable UPI payout.</p>
           <div class="space-y-4 pt-1">
             <div class="rounded-2xl glass-subpanel p-4 space-y-2">
-              <div class="flex justify-between text-xs font-bold">
-                <span class="text-slate-200">Verified 3-Step Cleanups / Month</span>
-                <span class="text-cyan-300 font-mono text-sm"><span id="calcCleanupsVal">12</span> cleanups</span>
-              </div>
+              <div class="flex justify-between text-xs font-bold"><span class="text-slate-200">Verified 3-Step Cleanups / Month</span><span class="text-cyan-300 font-mono text-sm"><span id="calcCleanupsVal">12</span> cleanups</span></div>
               <input id="calcCleanups" type="range" min="1" max="40" value="12" oninput="updateImpactCalc()" class="glass-slider" />
             </div>
-
             <div class="rounded-2xl glass-subpanel p-4 space-y-2">
-              <div class="flex justify-between text-xs font-bold">
-                <span class="text-slate-200">Friends Invited / Month</span>
-                <span class="text-amber-300 font-mono text-sm"><span id="calcReferralsVal">6</span> friends</span>
-              </div>
+              <div class="flex justify-between text-xs font-bold"><span class="text-slate-200">Friends Invited / Month</span><span class="text-amber-300 font-mono text-sm"><span id="calcReferralsVal">6</span> friends</span></div>
               <input id="calcReferrals" type="range" min="0" max="30" value="6" oninput="updateImpactCalc()" class="glass-slider" />
             </div>
           </div>
         </div>
 
         <div class="lg:w-1/2 w-full grid grid-cols-2 gap-4">
-          <div class="rounded-3xl glass-subpanel p-5 text-center space-y-1">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">Monthly Points</div>
-            <div id="calcTotalPts" class="text-3xl sm:text-4xl font-black text-cyan-300">390 PTS</div>
-            <div class="text-[11px] text-emerald-300 font-semibold">+50 PTS Signup Bonus Ready</div>
-          </div>
-          <div class="rounded-3xl glass-subpanel p-5 text-center space-y-1">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">Redeemable Value</div>
-            <div id="calcUpiValue" class="text-3xl sm:text-4xl font-black text-amber-300">₹39</div>
-            <div class="text-[11px] text-slate-300">500 PTS = ₹50 UPI Cash</div>
-          </div>
-          <div class="rounded-3xl glass-subpanel p-5 text-center space-y-1">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">Plastic Cleared</div>
-            <div id="calcPlasticKg" class="text-3xl sm:text-4xl font-black text-sky-300">18.0 kg</div>
-            <div class="text-[11px] text-slate-300">~1.5 kg per street cleanup</div>
-          </div>
-          <div class="rounded-3xl glass-subpanel p-5 text-center space-y-1">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">CO₂ Prevented</div>
-            <div id="calcCo2Kg" class="text-3xl sm:text-4xl font-black text-emerald-300">27.0 kg</div>
-            <div class="text-[11px] text-slate-300">Verified civic footprint</div>
-          </div>
+          <div class="rounded-3xl glass-subpanel p-5 text-center space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">Monthly Points</div><div id="calcTotalPts" class="text-3xl sm:text-4xl font-black text-cyan-300">390 PTS</div><div class="text-[11px] text-emerald-300 font-semibold">+50 PTS Signup Bonus Ready</div></div>
+          <div class="rounded-3xl glass-subpanel p-5 text-center space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">Redeemable Value</div><div id="calcUpiValue" class="text-3xl sm:text-4xl font-black text-amber-300">₹39</div><div class="text-[11px] text-slate-300">500 PTS = ₹50 UPI Cash</div></div>
+          <div class="rounded-3xl glass-subpanel p-5 text-center space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">Plastic Cleared</div><div id="calcPlasticKg" class="text-3xl sm:text-4xl font-black text-sky-300">18.0 kg</div><div class="text-[11px] text-slate-300">~1.5 kg per street cleanup</div></div>
+          <div class="rounded-3xl glass-subpanel p-5 text-center space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">CO₂ Prevented</div><div id="calcCo2Kg" class="text-3xl sm:text-4xl font-black text-emerald-300">27.0 kg</div><div class="text-[11px] text-slate-300">Verified civic footprint</div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 4. LIVE REFERRAL ENGINE + CUSTOM QR PASS -->
+  <!-- 4. REFERRAL & QR -->
   <section id="rewards" class="relative z-10 py-14 sm:py-22 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto reveal">
     <div class="bento-card rounded-[32px] p-8 sm:p-11 border border-amber-300/35 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-pink-500/15 blur-[90px] pointer-events-none"></div>
-
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-6 space-y-4">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-xs font-bold text-amber-300">
-            🎁 Gamified Civic Economy &amp; Instant QR Pass
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">
-            Invite a friend. Unlock <span class="text-amber-300">+15 PTS</span> Gift Boxes.
-          </h2>
-          <p class="text-sm text-slate-200/90 leading-relaxed">
-            Customize your personal referral code or let friends scan your instant EcoConnect QR Pass. Enter it during sign-up to unlock an instant +15 PTS Gift Box redeemable for UPI cash &amp; vouchers.
-          </p>
-
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill text-xs font-bold text-amber-300">🎁 Gamified Civic Economy &amp; Instant QR Pass</div>
+          <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">Invite a friend. Unlock <span class="text-amber-300">+15 PTS</span> Gift Boxes.</h2>
+          <p class="text-sm text-slate-200/90 leading-relaxed">Customize your personal referral code or let friends scan your instant EcoConnect QR Pass. Enter it during sign-up to unlock an instant +15 PTS Gift Box redeemable for UPI cash &amp; vouchers.</p>
           <div class="flex flex-wrap gap-3 pt-1 text-xs">
             <span class="px-3 py-1.5 rounded-xl glass-pill text-slate-100">500 PTS = <strong class="text-amber-300">₹50 UPI Cash</strong></span>
             <span class="px-3 py-1.5 rounded-xl glass-pill text-slate-100">1000 PTS = <strong class="text-amber-300">₹100 Amazon Pay</strong></span>
           </div>
         </div>
-
         <div class="lg:col-span-6">
           <div class="rounded-3xl glass-subpanel border border-cyan-300/45 p-6 shadow-2xl">
             <div class="grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
-              <!-- Custom Themed QR Pass -->
               <div class="sm:col-span-5 flex flex-col items-center">
                 <div class="p-1.5 rounded-2xl bg-gradient-to-br from-cyan-300 via-pink-500 to-amber-300 shadow-lg">
                   <div class="w-32 h-32 rounded-xl overflow-hidden bg-[#041022] flex items-center justify-center relative">
-                    <img
-                      id="customQrImg"
-                      alt="EcoConnect Referral QR"
-                      class="w-full h-full object-contain"
-                      onerror="this.style.display='none'; document.getElementById('fallbackQrCanvas').style.display='block';"
-                    />
+                    <img id="customQrImg" alt="EcoConnect Referral QR" class="w-full h-full object-contain" onerror="this.style.display='none'; document.getElementById('fallbackQrCanvas').style.display='block';" />
                     <canvas id="fallbackQrCanvas" width="128" height="128" style="display:none;"></canvas>
                   </div>
                 </div>
                 <span class="text-[10px] font-bold text-cyan-300 mt-2">Scan to Join &amp; Claim +15 PTS</span>
               </div>
-
-              <!-- Referral Input & Actions -->
               <div class="sm:col-span-7 space-y-3 text-center sm:text-left">
                 <div class="text-[11px] font-bold uppercase tracking-widest text-slate-300">Active Invite Referral Code</div>
-                <input
-                  id="referralInput"
-                  type="text"
-                  value="ECO-CONNECT"
-                  oninput="syncReferralCode(this.value)"
-                  aria-label="Referral Code"
-                  class="w-full text-center font-mono text-xl font-black tracking-widest text-amber-300 bg-black/35 border border-dashed border-amber-300/60 rounded-2xl py-2.5 px-3 focus:outline-none focus:border-cyan-300 uppercase"
-                />
-
+                <input id="referralInput" type="text" value="ECO-CONNECT" oninput="syncReferralCode(this.value)" aria-label="Referral Code" class="w-full text-center font-mono text-xl font-black tracking-widest text-amber-300 bg-black/35 border border-dashed border-amber-300/60 rounded-2xl py-2.5 px-3 focus:outline-none focus:border-cyan-300 uppercase" />
                 <div class="grid grid-cols-2 gap-2">
-                  <button onclick="copyReferralCode()" class="py-2.5 px-3 rounded-xl bg-gradient-to-r from-cyan-300 to-teal-300 hover:brightness-110 text-black font-extrabold text-xs transition-all active:scale-95">
-                    📋 Copy Code
-                  </button>
-                  <button onclick="copyInviteLink()" class="py-2.5 px-3 rounded-xl glass-pill hover:bg-white/[0.16] text-white font-bold text-xs transition-all active:scale-95">
-                    🔗 Copy Link
-                  </button>
+                  <button onclick="copyReferralCode()" class="py-2.5 px-3 rounded-xl bg-gradient-to-r from-cyan-300 to-teal-300 hover:brightness-110 text-black font-extrabold text-xs transition-all active:scale-95">📋 Copy Code</button>
+                  <button onclick="copyInviteLink()" class="py-2.5 px-3 rounded-xl glass-pill hover:bg-white/[0.16] text-white font-bold text-xs transition-all active:scale-95">🔗 Copy Link</button>
                 </div>
-
-                <a id="deepLinkTrigger" href="ecoconnect://invite?ref=ECO-CONNECT" class="block w-full text-center py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-pink-500 hover:brightness-110 text-white font-bold text-xs transition-all">
-                  📲 Already Installed? Open App
-                </a>
-
+                <a id="deepLinkTrigger" href="ecoconnect://invite?ref=ECO-CONNECT" class="block w-full text-center py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-pink-500 hover:brightness-110 text-white font-bold text-xs transition-all">📲 Already Installed? Open App</a>
                 <p id="refCopyStatus" class="text-xs font-semibold text-emerald-300 min-h-[16px]"></p>
               </div>
             </div>
@@ -828,23 +476,19 @@
     </div>
   </section>
 
-  <!-- 5. DIRECT APK DOWNLOAD & 3-STEP INSTALL GUIDE SECTION -->
+  <!-- 5. DIRECT APK DOWNLOAD -->
   <section id="apk-specs" class="relative z-10 py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">
     <div class="reveal">
       <p class="text-xs font-bold uppercase tracking-[0.22em] text-cyan-300 mb-3">Direct Android Release</p>
-      <h2 class="text-3xl sm:text-5xl font-black tracking-tight apple-hero-gradient mb-4">
-        Install EcoConnect Gold v3.3.1 in 30 seconds.
-      </h2>
-      <p class="text-sm sm:text-base text-slate-200/90 max-w-xl mx-auto mb-12">
-        Built natively in Kotlin &amp; Jetpack Compose for maximum speed, crisp 1440px camera capture, and smooth 60fps playback.
-      </p>
+      <h2 class="text-3xl sm:text-5xl font-black tracking-tight apple-hero-gradient mb-4">Install EcoConnect Gold v3.5.0 in 30 seconds.</h2>
+      <p class="text-sm sm:text-base text-slate-200/90 max-w-xl mx-auto mb-12">Built natively in Kotlin &amp; Jetpack Compose for maximum speed, crisp 1080p camera capture, and smooth 60fps playback.</p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left mb-12 reveal-stagger">
       <div class="bento-card rounded-3xl p-6 space-y-2.5">
         <div class="w-9 h-9 rounded-full bg-cyan-300 text-black font-black text-sm flex items-center justify-center">1</div>
         <h3 class="text-base font-bold text-white">Download Signed APK</h3>
-        <p class="text-xs text-slate-200/90 leading-relaxed">Tap <span class="text-cyan-300 font-semibold">Download APK (v3.3.1)</span> to save the official Android package directly to your device.</p>
+        <p class="text-xs text-slate-200/90 leading-relaxed">Tap <span class="text-cyan-300 font-semibold">Download APK (v3.5.0)</span> to save the official Android package directly to your device.</p>
       </div>
       <div class="bento-card rounded-3xl p-6 space-y-2.5">
         <div class="w-9 h-9 rounded-full bg-pink-400 text-black font-black text-sm flex items-center justify-center">2</div>
@@ -859,9 +503,7 @@
     </div>
 
     <div class="reveal">
-      <button onclick="openDownloadModal()" class="px-9 py-4 rounded-full bg-gradient-to-r from-cyan-300 via-teal-300 to-pink-400 text-black font-black text-sm tracking-tight shadow-2xl shadow-cyan-400/35 hover:scale-[1.04] active:scale-95 transition-all">
-        ⚡ Get EcoConnect Gold v3.3.1 APK Now
-      </button>
+      <button onclick="openDownloadModal()" class="px-9 py-4 rounded-full bg-gradient-to-r from-cyan-300 via-teal-300 to-pink-400 text-black font-black text-sm tracking-tight shadow-2xl shadow-cyan-400/35 hover:scale-[1.04] active:scale-95 transition-all">⚡ Get EcoConnect Gold v3.5.0 APK Now</button>
       <div class="mt-4 inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-pill text-xs text-slate-100">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
         <span>Live Global Installs: <strong id="sectionDownloadCount" class="text-cyan-300 font-extrabold">—</strong></span>
@@ -869,227 +511,106 @@
     </div>
   </section>
 
-  <!-- 6. LIQUID GLASS FOOTER WITH TERMS & CONDITIONS BUTTON -->
+  <!-- 6. FOOTER -->
   <footer class="relative z-10 liquid-glass border-t border-cyan-300/20 py-10 px-4 sm:px-6 lg:px-8 text-xs text-slate-300">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="font-semibold text-white">⚡ EcoConnect Gold v3.3.1</div>
+      <div class="font-semibold text-white">⚡ EcoConnect Gold v3.5.0</div>
       <div class="text-center text-slate-300">Native Kotlin • Jetpack Compose • Firebase Firestore • Gemini 3.5 AI</div>
-      <button onclick="openTermsModal()" class="px-4 py-2 rounded-full glass-pill hover:bg-white/[0.16] text-white font-semibold text-xs transition-all">
-        Terms &amp; Conditions
-      </button>
+      <button onclick="openTermsModal()" class="px-4 py-2 rounded-full glass-pill hover:bg-white/[0.16] text-white font-semibold text-xs transition-all">Terms &amp; Conditions</button>
     </div>
   </footer>
 
-  <!-- Floating Back-to-Top Liquid Glass Button -->
-  <button id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="fixed bottom-6 right-6 z-40 px-4 py-2.5 rounded-full glass-pill text-cyan-300 font-extrabold text-xs shadow-xl hover:scale-105 active:scale-95">
-    ↑ Top
-  </button>
+  <button id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="fixed bottom-6 right-6 z-40 px-4 py-2.5 rounded-full glass-pill text-cyan-300 font-extrabold text-xs shadow-xl hover:scale-105 active:scale-95">↑ Top</button>
 
-  <!-- TERMS & CONDITIONS FULL LIQUID GLASS MODAL -->
+  <!-- TERMS MODAL -->
   <div id="termsModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-2xl p-4">
     <div class="bento-card border border-white/25 rounded-[30px] max-w-lg w-full p-6 sm:p-7 shadow-2xl relative space-y-4 max-h-[82vh] overflow-y-auto">
       <button onclick="closeTermsModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full glass-pill hover:bg-white/20 text-white flex items-center justify-center text-sm font-bold">✕</button>
-
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-2xl glass-pill flex items-center justify-center text-lg">📜</div>
-        <div>
-          <h3 class="text-lg font-black text-white">Terms &amp; Conditions</h3>
-          <p class="text-xs text-cyan-300 font-semibold">EcoConnect Gold • v3.3.1</p>
-        </div>
-      </div>
-
+      <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-2xl glass-pill flex items-center justify-center text-lg">📜</div><div><h3 class="text-lg font-black text-white">Terms &amp; Conditions</h3><p class="text-xs text-cyan-300 font-semibold">EcoConnect Gold • v3.5.0</p></div></div>
       <div class="space-y-3 text-xs text-slate-200 leading-relaxed">
-        <div class="rounded-2xl glass-subpanel p-3.5">
-          <div class="font-bold text-white mb-1">1. Authentic Civic Submissions</div>
-          <p>All cleanup photos, videos, and incident reports uploaded to EcoConnect Gold must be genuine, real-world captures. AI-generated, manipulated, or duplicate media is automatically flagged and receives 0 PTS.</p>
-        </div>
-        <div class="rounded-2xl glass-subpanel p-3.5">
-          <div class="font-bold text-white mb-1">2. Direct Messages &amp; Media Sharing</div>
-          <p>Users are responsible for the photos, videos, and voice notes they send or save via Direct Messages and Municipal Dispatch. Do not share private or unauthorized content without consent.</p>
-        </div>
-        <div class="rounded-2xl glass-subpanel p-3.5">
-          <div class="font-bold text-white mb-1">3. Points, Referrals &amp; OTA Releases</div>
-          <p>Civic points and referral bonuses are awarded upon AI and system verification. Official APK updates are distributed through verified EcoConnect Gold GitHub releases.</p>
-        </div>
+        <div class="rounded-2xl glass-subpanel p-3.5"><div class="font-bold text-white mb-1">1. Authentic Civic Submissions</div><p>All cleanup photos, videos, and incident reports uploaded to EcoConnect Gold must be genuine, real-world captures. AI-generated, manipulated, or duplicate media is automatically flagged and receives 0 PTS.</p></div>
+        <div class="rounded-2xl glass-subpanel p-3.5"><div class="font-bold text-white mb-1">2. Direct Messages &amp; Media Sharing</div><p>Users are responsible for the photos, videos, and voice notes they send or save via Direct Messages and Municipal Dispatch. Do not share private or unauthorized content without consent.</p></div>
+        <div class="rounded-2xl glass-subpanel p-3.5"><div class="font-bold text-white mb-1">3. Points, Referrals &amp; OTA Releases</div><p>Civic points and referral bonuses are awarded upon AI and system verification. Official APK updates are distributed through verified EcoConnect Gold GitHub releases.</p></div>
       </div>
-
-      <button onclick="closeTermsModal()" class="w-full py-3 rounded-2xl bg-gradient-to-r from-cyan-300 to-teal-300 hover:brightness-110 text-black font-black text-xs transition-all">
-        I Understand &amp; Close
-      </button>
+      <button onclick="closeTermsModal()" class="w-full py-3 rounded-2xl bg-gradient-to-r from-cyan-300 to-teal-300 hover:brightness-110 text-black font-black text-xs transition-all">I Understand &amp; Close</button>
     </div>
   </div>
 
-  <!-- DIRECT APK DOWNLOAD FULL LIQUID GLASS MODAL -->
+  <!-- APK MODAL -->
   <div id="apkModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-2xl p-4">
     <div class="bento-card border border-cyan-300/50 rounded-[30px] max-w-md w-full p-6 sm:p-7 shadow-2xl relative space-y-5">
       <button onclick="closeDownloadModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full glass-pill hover:bg-white/20 text-white flex items-center justify-center text-sm font-bold">✕</button>
-
-      <div class="flex items-center gap-3">
-        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-300 via-teal-300 to-pink-500 flex items-center justify-center text-2xl shadow-lg">⚡</div>
-        <div>
-          <h3 class="text-lg font-black text-white">EcoConnect Gold APK</h3>
-          <p class="text-xs text-cyan-300 font-semibold">v3.3.1 • Universal Android (ARM64 / x86)</p>
-        </div>
-      </div>
-
+      <div class="flex items-center gap-3"><div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-300 via-teal-300 to-pink-500 flex items-center justify-center text-2xl shadow-lg">⚡</div><div><h3 class="text-lg font-black text-white">EcoConnect Gold APK</h3><p class="text-xs text-cyan-300 font-semibold">v3.5.0 • Universal Android (ARM64 / x86)</p></div></div>
       <div class="rounded-2xl glass-subpanel p-4 space-y-2 text-xs">
         <div class="flex justify-between"><span class="text-slate-300">Package Name</span><span class="font-mono text-white">eco.connect</span></div>
-        <div class="flex justify-between"><span class="text-slate-300">Release Tag</span><span class="font-mono text-cyan-300 font-bold">v3.3.1 (OTA Live)</span></div>
+        <div class="flex justify-between"><span class="text-slate-300">Release Tag</span><span class="font-mono text-cyan-300 font-bold">v3.5.0 (OTA Live)</span></div>
         <div class="flex justify-between"><span class="text-slate-300">Real-Time Downloads</span><span id="modalDownloadCount" class="font-mono text-sky-300 font-bold">—</span></div>
         <div class="flex justify-between"><span class="text-slate-300">Min Android OS</span><span class="text-white font-semibold">Android 8.0 (API 26)+</span></div>
         <div class="flex justify-between"><span class="text-slate-300">AI Verification</span><span class="text-emerald-300 font-bold">Gemini 3.5 Flash Active</span></div>
         <div class="flex justify-between"><span class="text-slate-300">Active Referral Code</span><span id="modalRefCode" class="font-mono text-amber-300 font-bold">ECO-CONNECT</span></div>
       </div>
-
       <div class="rounded-2xl bg-amber-400/15 border border-amber-300/35 p-3.5 flex items-center justify-between gap-3">
-        <div class="text-xs text-amber-100">
-          Copy code <strong id="modalRefCodeInline" class="text-amber-300">ECO-CONNECT</strong> before installing for +15 PTS!
-        </div>
+        <div class="text-xs text-amber-100">Copy code <strong id="modalRefCodeInline" class="text-amber-300">ECO-CONNECT</strong> before installing for +15 PTS!</div>
         <button onclick="copyReferralCode()" class="px-3 py-1.5 rounded-xl bg-amber-300 text-black font-extrabold text-xs shrink-0">Copy</button>
       </div>
-
       <button id="confirmApkBtn" onclick="triggerApkDownload()" class="w-full py-4 rounded-2xl bg-gradient-to-r from-cyan-300 via-teal-300 to-pink-400 hover:brightness-110 text-black font-black text-sm shadow-xl shadow-cyan-400/30 flex items-center justify-center gap-2 transition-all">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
-        </svg>
-        Start Direct v3.3.1 APK Download
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" /></svg>
+        Start Direct v3.5.0 APK Download
       </button>
-
       <p id="downloadFeedback" class="text-center text-xs text-emerald-300 font-semibold min-h-[16px]"></p>
     </div>
   </div>
 
-  <!-- INTERACTIVE JAVASCRIPT -->
   <script>
-    // =========================================================
-    // 0. GTA6 VICE-NEON PARALLAX ATMOSPHERE + SCROLL PROGRESS
-    // =========================================================
     const bgCv = document.getElementById("bgAtmosphere");
     const bgCtx = bgCv.getContext("2d");
     let mx = 0, my = 0, bgT = 0;
-
-    function resizeBg() {
-      bgCv.width = window.innerWidth;
-      bgCv.height = window.innerHeight;
-    }
+    function resizeBg() { bgCv.width = window.innerWidth; bgCv.height = window.innerHeight; }
     resizeBg();
     window.addEventListener("resize", resizeBg);
-    window.addEventListener("mousemove", (e) => {
-      mx = (e.clientX / window.innerWidth - 0.5) * 2;
-      my = (e.clientY / window.innerHeight - 0.5) * 2;
-    });
-
-    const sparks = Array.from({ length: 68 }, () => ({
-      x: Math.random(),
-      y: Math.random(),
-      vx: (Math.random() - 0.5) * 0.00032,
-      vy: -0.00018 - Math.random() * 0.00048,
-      r: 1.2 + Math.random() * 2.4,
-      col: ["#00E5FF", "#14F1D9", "#FF2E93", "#FBBF24", "#38BDF8"][Math.floor(Math.random() * 5)],
-      a: 0.25 + Math.random() * 0.65
-    }));
-
+    window.addEventListener("mousemove", (e) => { mx = (e.clientX / window.innerWidth - 0.5) * 2; my = (e.clientY / window.innerHeight - 0.5) * 2; });
+    const sparks = Array.from({ length: 68 }, () => ({ x: Math.random(), y: Math.random(), vx: (Math.random() - 0.5) * 0.00032, vy: -0.00018 - Math.random() * 0.00048, r: 1.2 + Math.random() * 2.4, col: ["#00E5FF", "#14F1D9", "#FF2E93", "#FBBF24", "#38BDF8"][Math.floor(Math.random() * 5)], a: 0.25 + Math.random() * 0.65 }));
     function renderBg() {
-      bgT += 0.012;
-      const W = bgCv.width, H = bgCv.height;
-      bgCtx.clearRect(0, 0, W, H);
-
-      // Perspective Vice-Neon Synth Grid at bottom horizon
+      bgT += 0.012; const W = bgCv.width, H = bgCv.height; bgCtx.clearRect(0, 0, W, H);
       const horizonY = H * 0.72 + my * 14;
-      bgCtx.save();
-      bgCtx.strokeStyle = "rgba(0, 229, 255, 0.075)";
-      bgCtx.lineWidth = 1;
-      for (let i = -8; i <= 8; i++) {
-        bgCtx.beginPath();
-        bgCtx.moveTo(W * 0.5 + i * 48 + mx * 20, horizonY);
-        bgCtx.lineTo(W * 0.5 + i * 240 + mx * 45, H);
-        bgCtx.stroke();
-      }
-      for (let j = 0; j < 7; j++) {
-        const prog = (j / 7) + ((bgT * 0.14) % (1 / 7));
-        const y = horizonY + Math.pow(prog, 1.8) * (H - horizonY);
-        bgCtx.beginPath();
-        bgCtx.moveTo(0, y);
-        bgCtx.lineTo(W, y);
-        bgCtx.stroke();
-      }
+      bgCtx.save(); bgCtx.strokeStyle = "rgba(0, 229, 255, 0.075)"; bgCtx.lineWidth = 1;
+      for (let i = -8; i <= 8; i++) { bgCtx.beginPath(); bgCtx.moveTo(W * 0.5 + i * 48 + mx * 20, horizonY); bgCtx.lineTo(W * 0.5 + i * 240 + mx * 45, H); bgCtx.stroke(); }
+      for (let j = 0; j < 7; j++) { const prog = (j / 7) + ((bgT * 0.14) % (1 / 7)); const y = horizonY + Math.pow(prog, 1.8) * (H - horizonY); bgCtx.beginPath(); bgCtx.moveTo(0, y); bgCtx.lineTo(W, y); bgCtx.stroke(); }
       bgCtx.restore();
-
-      // Floating Vice-Cyan sparks
-      sparks.forEach((s) => {
-        s.x = (s.x + s.vx + 1) % 1;
-        s.y = (s.y + s.vy + 1) % 1;
-        const px = s.x * W + mx * 18;
-        const py = s.y * H + my * 14;
-        bgCtx.fillStyle = s.col;
-        bgCtx.globalAlpha = s.a * (0.65 + 0.35 * Math.sin(bgT * 3 + s.x * 12));
-        bgCtx.beginPath();
-        bgCtx.arc(px, py, s.r, 0, Math.PI * 2);
-        bgCtx.fill();
-      });
-      bgCtx.globalAlpha = 1;
-      requestAnimationFrame(renderBg);
+      sparks.forEach((s) => { s.x = (s.x + s.vx + 1) % 1; s.y = (s.y + s.vy + 1) % 1; const px = s.x * W + mx * 18; const py = s.y * H + my * 14; bgCtx.fillStyle = s.col; bgCtx.globalAlpha = s.a * (0.65 + 0.35 * Math.sin(bgT * 3 + s.x * 12)); bgCtx.beginPath(); bgCtx.arc(px, py, s.r, 0, Math.PI * 2); bgCtx.fill(); });
+      bgCtx.globalAlpha = 1; requestAnimationFrame(renderBg);
     }
     requestAnimationFrame(renderBg);
 
-    // Top Scroll Progress + Back-to-Top Visibility
     const progBar = document.getElementById("scrollProgress");
     const backBtn = document.getElementById("backToTop");
     window.addEventListener("scroll", () => {
-      const scrollTop = window.scrollY;
-      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      const scrollTop = window.scrollY; const docH = document.documentElement.scrollHeight - window.innerHeight;
       const pct = docH > 0 ? Math.min(100, (scrollTop / docH) * 100) : 0;
       if (progBar) progBar.style.width = pct + "%";
-      if (backBtn) {
-        if (scrollTop > 420) backBtn.classList.add("show");
-        else backBtn.classList.remove("show");
-      }
+      if (backBtn) { if (scrollTop > 420) backBtn.classList.add("show"); else backBtn.classList.remove("show"); }
     }, { passive: true });
 
-    // =========================================================
-    // 1. APK DOWNLOAD, REFERRAL & QR ENGINE
-    // =========================================================
-    const DIRECT_APK_DOWNLOAD_URL = "https://github.com/ecoconnect-app/ecoconnect-gold/releases/download/v3.3.1/app-debug.apk";
-
+    const DIRECT_APK_DOWNLOAD_URL = "https://github.com/ecoconnect-app/ecoconnect-gold/releases/download/v3.5.0/app-debug.apk";
     const urlParams = new URLSearchParams(window.location.search);
     let activeRefCode = (urlParams.get("ref") || "ECO-CONNECT").trim().toUpperCase();
 
     function drawFallbackQr(codeText) {
-      const canvas = document.getElementById("fallbackQrCanvas");
-      if (!canvas) return;
-      const ctx = canvas.getContext("2d");
-      ctx.fillStyle = "#041022";
-      ctx.fillRect(0, 0, 128, 128);
-      let hash = 2166136261;
-      for (let i = 0; i < codeText.length; i++) {
-        hash ^= codeText.charCodeAt(i);
-        hash = Math.imul(hash, 16777619);
-      }
-      const cells = 16, cellSize = 6, offset = 16;
-      ctx.fillStyle = "#00E5FF";
-      for (let r = 0; r < cells; r++) {
-        for (let c = 0; c < cells; c++) {
-          const isFinder = (r < 4 && c < 4) || (r < 4 && c > cells - 5) || (r > cells - 5 && c < 4);
-          const bit = ((hash >>> ((r * 3 + c) % 24)) ^ (r * 7 + c * 13)) & 1;
-          if (isFinder || bit === 1) {
-            ctx.fillRect(offset + c * cellSize, offset + r * cellSize, cellSize - 1, cellSize - 1);
-          }
-        }
+      const canvas = document.getElementById("fallbackQrCanvas"); if (!canvas) return;
+      const ctx = canvas.getContext("2d"); ctx.fillStyle = "#041022"; ctx.fillRect(0, 0, 128, 128);
+      let hash = 2166136261; for (let i = 0; i < codeText.length; i++) { hash ^= codeText.charCodeAt(i); hash = Math.imul(hash, 16777619); }
+      const cells = 16, cellSize = 6, offset = 16; ctx.fillStyle = "#00E5FF";
+      for (let r = 0; r < cells; r++) for (let c = 0; c < cells; c++) {
+        const isFinder = (r < 4 && c < 4) || (r < 4 && c > cells - 5) || (r > cells - 5 && c < 4);
+        const bit = ((hash >>> ((r * 3 + c) % 24)) ^ (r * 7 + c * 13)) & 1;
+        if (isFinder || bit === 1) ctx.fillRect(offset + c * cellSize, offset + r * cellSize, cellSize - 1, cellSize - 1);
       }
     }
-
     function updateCustomQrPass(code) {
-      const baseUrl = window.location.origin + window.location.pathname;
-      const inviteUrl = baseUrl + "?ref=" + encodeURIComponent(code);
-      const qrImg = document.getElementById("customQrImg");
-      drawFallbackQr(code);
-      if (qrImg) {
-        qrImg.style.display = "block";
-        document.getElementById("fallbackQrCanvas").style.display = "none";
-        qrImg.src = "https://api.qrserver.com/v1/create-qr-code/?size=220x220&color=00E5FF&bgcolor=041022&margin=6&data=" + encodeURIComponent(inviteUrl);
-      }
+      const inviteUrl = window.location.origin + window.location.pathname + "?ref=" + encodeURIComponent(code);
+      const qrImg = document.getElementById("customQrImg"); drawFallbackQr(code);
+      if (qrImg) { qrImg.style.display = "block"; document.getElementById("fallbackQrCanvas").style.display = "none"; qrImg.src = "https://api.qrserver.com/v1/create-qr-code/?size=220x220&color=00E5FF&bgcolor=041022&margin=6&data=" + encodeURIComponent(inviteUrl); }
     }
-
     function syncReferralCode(val) {
       activeRefCode = (val || "ECO-CONNECT").trim().toUpperCase();
       document.getElementById("modalRefCode").innerText = activeRefCode;
@@ -1098,84 +619,44 @@
       document.getElementById("deepLinkTrigger").href = "ecoconnect://invite?ref=" + encodeURIComponent(activeRefCode);
       updateCustomQrPass(activeRefCode);
     }
-
-    const refInputEl = document.getElementById("referralInput");
-    refInputEl.value = activeRefCode;
+    document.getElementById("referralInput").value = activeRefCode;
     syncReferralCode(activeRefCode);
 
     function copyTextToClipboard(text, successMsg) {
       const statusEl = document.getElementById("refCopyStatus");
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => {
-          statusEl.innerText = successMsg;
-        }).catch(() => fallbackCopy(text, successMsg));
-      } else {
-        fallbackCopy(text, successMsg);
-      }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => { statusEl.innerText = successMsg; }).catch(() => fallbackCopy(text, successMsg));
+      else fallbackCopy(text, successMsg);
     }
-
     function fallbackCopy(text, successMsg) {
-      const temp = document.createElement("textarea");
-      temp.value = text;
-      document.body.appendChild(temp);
-      temp.select();
-      document.execCommand("copy");
-      document.body.removeChild(temp);
+      const temp = document.createElement("textarea"); temp.value = text; document.body.appendChild(temp); temp.select(); document.execCommand("copy"); document.body.removeChild(temp);
       document.getElementById("refCopyStatus").innerText = successMsg;
     }
-
-    function copyReferralCode() {
-      copyTextToClipboard(activeRefCode, 'Code "' + activeRefCode + '" copied! Paste it during EcoConnect sign-up.');
-    }
-
-    function copyInviteLink() {
-      const baseUrl = window.location.origin + window.location.pathname;
-      const fullLink = baseUrl + "?ref=" + encodeURIComponent(activeRefCode);
-      copyTextToClipboard(fullLink, "Invite link copied with " + activeRefCode + " attached!");
-    }
-
-    function focusLivePhone() {
-      document.getElementById("livePhoneStage").scrollIntoView({ behavior: "smooth", block: "center" });
-      showSimToast("⚡", "Interactive App v3.3.1 Ready", "Explore all 5 tabs & DM Video Popup!");
-    }
+    function copyReferralCode() { copyTextToClipboard(activeRefCode, 'Code "' + activeRefCode + '" copied! Paste it during EcoConnect sign-up.'); }
+    function copyInviteLink() { copyTextToClipboard(window.location.origin + window.location.pathname + "?ref=" + encodeURIComponent(activeRefCode), "Invite link copied with " + activeRefCode + " attached!"); }
+    function focusLivePhone() { document.getElementById("livePhoneStage").scrollIntoView({ behavior: "smooth", block: "center" }); showSimToast("⚡", "Interactive App v3.5.0 Ready", "Explore all 5 tabs & DM Video Popup!"); }
 
     function updateImpactCalc() {
       const cleanups = parseInt(document.getElementById("calcCleanups").value, 10) || 1;
       const referrals = parseInt(document.getElementById("calcReferrals").value, 10) || 0;
       const totalPts = cleanups * 25 + referrals * 15;
-      const upiRs = Math.floor(totalPts / 10);
-      const plasticKg = (cleanups * 1.5).toFixed(1);
-      const co2Kg = (cleanups * 2.25).toFixed(1);
-
       document.getElementById("calcCleanupsVal").innerText = cleanups;
       document.getElementById("calcReferralsVal").innerText = referrals;
       document.getElementById("calcTotalPts").innerText = totalPts.toLocaleString("en-IN") + " PTS";
-      document.getElementById("calcUpiValue").innerText = "₹" + upiRs.toLocaleString("en-IN");
-      document.getElementById("calcPlasticKg").innerText = plasticKg + " kg";
-      document.getElementById("calcCo2Kg").innerText = co2Kg + " kg";
+      document.getElementById("calcUpiValue").innerText = "₹" + Math.floor(totalPts / 10).toLocaleString("en-IN");
+      document.getElementById("calcPlasticKg").innerText = (cleanups * 1.5).toFixed(1) + " kg";
+      document.getElementById("calcCo2Kg").innerText = (cleanups * 2.25).toFixed(1) + " kg";
     }
     updateImpactCalc();
 
     async function checkLiveGithubRelease() {
-      const badge = document.getElementById("githubLiveBadge");
-      if (badge) badge.innerText = "Checking GitHub...";
+      const badge = document.getElementById("githubLiveBadge"); if (badge) badge.innerText = "Checking GitHub...";
       try {
         const res = await fetch("https://api.github.com/repos/ecoconnect-app/ecoconnect-gold/releases/latest", { cache: "no-store" });
-        if (res.ok) {
-          const data = await res.json();
-          const tag = data.tag_name || "v3.3.1";
-          if (badge) badge.innerText = "✓ Live Release: " + tag;
-        } else {
-          if (badge) badge.innerText = "Latest: v3.3.1";
-        }
-      } catch (_) {
-        if (badge) badge.innerText = "Latest: v3.3.1";
-      }
+        if (res.ok) { const data = await res.json(); if (badge) badge.innerText = "✓ Live Release: " + (data.tag_name || "v3.5.0"); }
+        else if (badge) badge.innerText = "Latest: v3.5.0";
+      } catch (_) { if (badge) badge.innerText = "Latest: v3.5.0"; }
     }
 
-    // =========================================================
-    // 2. INTERACTIVE PHONE SIMULATOR
-    // =========================================================
     const langDict = {
       English: { home: "Home", clips: "Clips", help: "Help", rewards: "Rewards", profile: "Profile", scan: "SCAN & CLEAN", upload: "Upload Evidence ➔", feed: "Community Incidents Feed", refer: "Refer +15" },
       Telugu:  { home: "హోమ్", clips: "క్లిప్స్", help: "సహాయం", rewards: "రివార్డ్స్", profile: "ప్రొఫైల్", scan: "స్కాన్ & క్లీన్", upload: "ఆధారం అప్‌లోడ్ ➔", feed: "కమ్యూనిటీ క్లీనప్ ఫీడ్", refer: "రిఫర్ +15" },
@@ -1185,85 +666,16 @@
 
     function initialSimState() {
       return {
-        tab: 0,
-        points: 120,
-        language: "English",
-        referralClaimed: false,
-        activeReelIndex: 0,
-        reelPaused: false,
+        tab: 0, points: 120, language: "English", referralClaimed: false, activeReelIndex: 0, reelPaused: false,
         posts: [
-          {
-            id: "post-1",
-            author: "Arjun Rao",
-            handle: "arjun_eco",
-            location: "Polipalle Main Road, Bhogapuram, AP",
-            desc: "Cleared 3 bags of single-use plastic bottles near highway bus stop!",
-            points: 25,
-            aiVerified: true,
-            aiNote: "Gemini AI: Sequential Before/After street cleanup verified.",
-            slideIdx: 2,
-            slides: [
-              { label: "Step 1 • Before Litter", bg: "from-amber-950 via-stone-900 to-slate-950", badge: "Plastic & Wrapper Pile Detected", emoji: "🗑️🧴🥤" },
-              { label: "Step 2 • Cleaning In-Progress", bg: "from-sky-950 via-slate-900 to-indigo-950", badge: "Collection Bags & Broom Active", emoji: "🧹🧤♻️" },
-              { label: "Step 3 • After Cleaned", bg: "from-emerald-950 via-teal-950 to-slate-950", badge: "100% Spot Cleared • Verified", emoji: "✨🌿🛣️" }
-            ],
-            likes: 42,
-            liked: false,
-            saved: true,
-            comments: [
-              { user: "Priya Eco", text: "Super work Arjun! Road looks spotless" },
-              { user: "Swachh Squad", text: "+25 Civic Points credited!" }
-            ]
-          },
-          {
-            id: "post-2",
-            author: "Priya Sharma",
-            handle: "priya_eco",
-            location: "Madhurawada Junction, Visakhapatnam",
-            desc: "Morning canal side cleanup drive with community volunteers.",
-            points: 25,
-            aiVerified: true,
-            aiNote: "Gemini AI: Authentic outdoor cleanup confirmed.",
-            slideIdx: 0,
-            slides: [
-              { label: "Step 1 • Before Litter", bg: "from-rose-950 via-slate-900 to-black", badge: "Drainage Blockage Litter", emoji: "🛍️🥤🍂" },
-              { label: "Step 3 • After Cleaned", bg: "from-emerald-950 via-cyan-950 to-slate-950", badge: "Clean Walkway Restored", emoji: "🌱💧✅" }
-            ],
-            likes: 29,
-            liked: true,
-            saved: false,
-            comments: [{ user: "Eco Warrior", text: "Inspiring teamwork!" }]
-          }
+          { id: "post-1", author: "Arjun Rao", handle: "arjun_eco", location: "Polipalle Main Road, Bhogapuram, AP", desc: "Cleared 3 bags of single-use plastic bottles near highway bus stop!", points: 25, aiVerified: true, aiNote: "Gemini AI: Sequential Before/After street cleanup verified.", slideIdx: 2, slides: [{ label: "Step 1 • Before Litter", bg: "from-amber-950 via-stone-900 to-slate-950", badge: "Plastic & Wrapper Pile Detected", emoji: "🗑️🧴🥤" }, { label: "Step 2 • Cleaning In-Progress", bg: "from-sky-950 via-slate-900 to-indigo-950", badge: "Collection Bags & Broom Active", emoji: "🧹🧤♻️" }, { label: "Step 3 • After Cleaned", bg: "from-emerald-950 via-teal-950 to-slate-950", badge: "100% Spot Cleared • Verified", emoji: "✨🌿🛣️" }], likes: 42, liked: false, saved: true, comments: [{ user: "Priya Eco", text: "Super work Arjun! Road looks spotless" }, { user: "Swachh Squad", text: "+25 Civic Points credited!" }] },
+          { id: "post-2", author: "Priya Sharma", handle: "priya_eco", location: "Madhurawada Junction, Visakhapatnam", desc: "Morning canal side cleanup drive with community volunteers.", points: 25, aiVerified: true, aiNote: "Gemini AI: Authentic outdoor cleanup confirmed.", slideIdx: 0, slides: [{ label: "Step 1 • Before Litter", bg: "from-rose-950 via-slate-900 to-black", badge: "Drainage Blockage Litter", emoji: "🛍️🥤🍂" }, { label: "Step 3 • After Cleaned", bg: "from-emerald-950 via-cyan-950 to-slate-950", badge: "Clean Walkway Restored", emoji: "🌱💧✅" }], likes: 29, liked: true, saved: false, comments: [{ user: "Eco Warrior", text: "Inspiring teamwork!" }] }
         ],
         reels: [
-          {
-            id: "reel-1",
-            author: "arjun_eco",
-            location: "Bhogapuram NH-16 Junction",
-            caption: "60fps Timelapse: Clearing 15kg roadside plastic waste in 20 mins! #EcoConnect",
-            points: 20,
-            likes: 148,
-            liked: false,
-            saved: false,
-            gradient: "from-teal-950 via-slate-900 to-indigo-950",
-            visualEmoji: "🎬♻️🌿"
-          },
-          {
-            id: "reel-2",
-            author: "priya_eco",
-            location: "RK Beach Promenade, Vizag",
-            caption: "Sunset beach cleanup reel — zero plastic left behind!",
-            points: 20,
-            likes: 214,
-            liked: true,
-            saved: true,
-            gradient: "from-indigo-950 via-slate-900 to-emerald-950",
-            visualEmoji: "🌊🧹🐢"
-          }
+          { id: "reel-1", author: "arjun_eco", location: "Bhogapuram NH-16 Junction", caption: "60fps Timelapse: Clearing 15kg roadside plastic waste in 20 mins! #EcoConnect", points: 20, likes: 148, liked: false, saved: false, gradient: "from-teal-950 via-slate-900 to-indigo-950", visualEmoji: "🎬♻️🌿" },
+          { id: "reel-2", author: "priya_eco", location: "RK Beach Promenade, Vizag", caption: "Sunset beach cleanup reel — zero plastic left behind!", points: 20, likes: 214, liked: true, saved: true, gradient: "from-indigo-950 via-slate-900 to-emerald-950", visualEmoji: "🌊🧹🐢" }
         ],
-        aiMessages: [
-          { isUser: false, text: "Hi Eco Warrior! Nenu Eco Help AI (Gemini 3.5). Cleanup points, anti-fake rules, leda municipal 1912 complaints gurinchi adagandi!" }
-        ],
+        aiMessages: [{ isUser: false, text: "Hi Eco Warrior! Nenu Eco Help AI (Gemini 3.5). Cleanup points, anti-fake rules, leda municipal 1912 complaints gurinchi adagandi!" }],
         dmChats: [
           { user: "Arjun Rao", handle: "arjun_eco", lastMsg: "🎬 Sent a cleanup video clip (Tap to open Popup)", hasVideo: true },
           { user: "Priya Sharma", handle: "priya_eco", lastMsg: "Uploaded my 60fps EcoClip, got +20 PTS!", hasVideo: false }
@@ -1271,289 +683,58 @@
       };
     }
 
-    let sim = initialSimState();
-    let toastTimer = null;
-
+    let sim = initialSimState(), toastTimer = null;
     function showSimToast(icon, title, sub) {
       const box = document.getElementById("simTopToast");
-      document.getElementById("simToastIcon").innerText = icon;
-      document.getElementById("simToastTitle").innerText = title;
-      document.getElementById("simToastSub").innerText = sub;
-      box.classList.remove("hidden");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => box.classList.add("hidden"), 3200);
+      document.getElementById("simToastIcon").innerText = icon; document.getElementById("simToastTitle").innerText = title; document.getElementById("simToastSub").innerText = sub;
+      box.classList.remove("hidden"); clearTimeout(toastTimer); toastTimer = setTimeout(() => box.classList.add("hidden"), 3200);
     }
-
     function hideSimToast() { document.getElementById("simTopToast").classList.add("hidden"); }
-
     function updateSimHeaderAndNav() {
       const tr = langDict[sim.language] || langDict.English;
-      document.getElementById("simPointsBadge").innerText = sim.points;
-      document.getElementById("hdrReferLbl").innerText = tr.refer;
-      document.getElementById("navLbl-0").innerText = tr.home;
-      document.getElementById("navLbl-1").innerText = tr.clips;
-      document.getElementById("navLbl-2").innerText = tr.help;
-      document.getElementById("navLbl-3").innerText = tr.rewards;
-      document.getElementById("navLbl-4").innerText = tr.profile;
-
-      for (let i = 0; i < 5; i++) {
-        const el = document.getElementById("ptab-" + i);
-        el.className = i === sim.tab
-          ? "phone-tab flex flex-col items-center py-1 rounded-xl text-cyan-300 bg-cyan-300/12 transition-all"
-          : "phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all";
-      }
+      document.getElementById("simPointsBadge").innerText = sim.points; document.getElementById("hdrReferLbl").innerText = tr.refer;
+      document.getElementById("navLbl-0").innerText = tr.home; document.getElementById("navLbl-1").innerText = tr.clips; document.getElementById("navLbl-2").innerText = tr.help; document.getElementById("navLbl-3").innerText = tr.rewards; document.getElementById("navLbl-4").innerText = tr.profile;
+      for (let i = 0; i < 5; i++) document.getElementById("ptab-" + i).className = i === sim.tab ? "phone-tab flex flex-col items-center py-1 rounded-xl text-cyan-300 bg-cyan-300/12 transition-all" : "phone-tab flex flex-col items-center py-1 rounded-xl text-slate-400 hover:text-white transition-all";
     }
-
-    function switchPhoneTab(idx) {
-      sim.tab = idx;
-      closePhoneOverlay();
-      updateSimHeaderAndNav();
-      renderPhoneScreen();
-    }
-
-    function resetMiniApp() {
-      sim = initialSimState();
-      closePhoneOverlay();
-      updateSimHeaderAndNav();
-      renderPhoneScreen();
-      showSimToast("🔄", "Demo Reset", "Restored to 120 PTS & default feed");
-    }
-
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
+    function switchPhoneTab(idx) { sim.tab = idx; closePhoneOverlay(); updateSimHeaderAndNav(); renderPhoneScreen(); }
+    function resetMiniApp() { sim = initialSimState(); closePhoneOverlay(); updateSimHeaderAndNav(); renderPhoneScreen(); showSimToast("🔄", "Demo Reset", "Restored to 120 PTS & default feed"); }
+    function escapeHtml(str) { return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
     function renderPhoneScreen() {
-      const container = document.getElementById("phoneScreenContent");
-      const tr = langDict[sim.language] || langDict.English;
-
+      const container = document.getElementById("phoneScreenContent"); const tr = langDict[sim.language] || langDict.English;
       if (sim.tab === 0) {
         let postsHtml = "";
         sim.posts.forEach((p, idx) => {
           const curSlide = p.slides[p.slideIdx] || p.slides[0];
-          const verifiedBadge = p.aiVerified
-            ? '<span class="text-[9px] font-black text-emerald-300 shrink-0">+' + p.points + ' PTS ✓</span>'
-            : '<span class="text-[9px] font-black text-rose-400 shrink-0">0 PTS</span>';
-          const noteColor = p.aiVerified ? "text-emerald-300" : "text-rose-300";
-          const likeColor = p.liked ? "text-rose-500" : "text-slate-300";
-          const likeIcon = p.liked ? "❤️" : "🤍";
-          const saveColor = p.saved ? "text-amber-300" : "text-slate-400";
-          const saveText = p.saved ? "🔖 Saved" : "📑 Save";
-
           postsHtml +=
             '<div class="rounded-2xl bg-white/[0.05] border border-cyan-300/20 p-2.5 space-y-2">' +
-              '<div class="flex items-center justify-between">' +
-                '<div class="flex items-center gap-2 min-w-0">' +
-                  '<div class="w-6 h-6 rounded-full bg-gradient-to-br from-cyan-300 to-pink-500 flex items-center justify-center text-[10px] font-black text-black shrink-0">' + escapeHtml(p.author[0]) + '</div>' +
-                  '<div class="truncate">' +
-                    '<div class="text-[10px] font-bold text-white truncate">' + escapeHtml(p.author) + '</div>' +
-                    '<div class="text-[8.5px] text-slate-400 truncate">📍 ' + escapeHtml(p.location) + '</div>' +
-                  '</div>' +
-                '</div>' +
-                verifiedBadge +
-              '</div>' +
-              '<div class="text-[8.5px] ' + noteColor + ' leading-tight">' + escapeHtml(p.aiNote) + '</div>' +
-              '<div onclick="cyclePostSlide(' + idx + ')" class="cursor-pointer h-28 rounded-xl bg-gradient-to-br ' + curSlide.bg + ' border border-white/15 p-2.5 flex flex-col justify-between relative group">' +
-                '<div class="flex items-center justify-between">' +
-                  '<span class="px-2 py-0.5 rounded-md bg-black/75 text-cyan-300 text-[8.5px] font-bold">' + escapeHtml(curSlide.label) + '</span>' +
-                  '<span class="px-1.5 py-0.5 rounded-md bg-black/65 text-white text-[8px]">Tap (' + (p.slideIdx + 1) + '/' + p.slides.length + ')</span>' +
-                '</div>' +
-                '<div class="text-center text-2xl my-auto group-hover:scale-110 transition-transform">' + curSlide.emoji + '</div>' +
-                '<div class="text-[8.5px] text-center font-semibold text-white bg-black/55 rounded-lg py-0.5 px-2">' + escapeHtml(curSlide.badge) + '</div>' +
-              '</div>' +
+              '<div class="flex items-center justify-between"><div class="flex items-center gap-2 min-w-0"><div class="w-6 h-6 rounded-full bg-gradient-to-br from-cyan-300 to-pink-500 flex items-center justify-center text-[10px] font-black text-black shrink-0">' + escapeHtml(p.author[0]) + '</div><div class="truncate"><div class="text-[10px] font-bold text-white truncate">' + escapeHtml(p.author) + '</div><div class="text-[8.5px] text-slate-400 truncate">📍 ' + escapeHtml(p.location) + '</div></div></div>' + (p.aiVerified ? '<span class="text-[9px] font-black text-emerald-300 shrink-0">+' + p.points + ' PTS ✓</span>' : '<span class="text-[9px] font-black text-rose-400 shrink-0">0 PTS</span>') + '</div>' +
+              '<div class="text-[8.5px] ' + (p.aiVerified ? "text-emerald-300" : "text-rose-300") + ' leading-tight">' + escapeHtml(p.aiNote) + '</div>' +
+              '<div onclick="cyclePostSlide(' + idx + ')" class="cursor-pointer h-28 rounded-xl bg-gradient-to-br ' + curSlide.bg + ' border border-white/15 p-2.5 flex flex-col justify-between relative group"><div class="flex items-center justify-between"><span class="px-2 py-0.5 rounded-md bg-black/75 text-cyan-300 text-[8.5px] font-bold">' + escapeHtml(curSlide.label) + '</span><span class="px-1.5 py-0.5 rounded-md bg-black/65 text-white text-[8px]">Tap (' + (p.slideIdx + 1) + '/' + p.slides.length + ')</span></div><div class="text-center text-2xl my-auto group-hover:scale-110 transition-transform">' + curSlide.emoji + '</div><div class="text-[8.5px] text-center font-semibold text-white bg-black/55 rounded-lg py-0.5 px-2">' + escapeHtml(curSlide.badge) + '</div></div>' +
               '<p class="text-[9.5px] text-slate-300 leading-snug">' + escapeHtml(p.desc) + '</p>' +
-              '<div class="flex items-center justify-between pt-1 border-t border-white/[0.08]">' +
-                '<div class="flex items-center gap-2.5">' +
-                  '<button onclick="togglePostLike(' + idx + ')" class="flex items-center gap-1 text-[10px] font-bold ' + likeColor + '">' +
-                    '<span>' + likeIcon + '</span><span>' + p.likes + '</span>' +
-                  '</button>' +
-                  '<button onclick="openCommentsOverlay(' + idx + ')" class="flex items-center gap-1 text-[10px] font-bold text-cyan-300">' +
-                    '<span>💬</span><span>' + p.comments.length + '</span>' +
-                  '</button>' +
-                  '<button onclick="togglePostSave(' + idx + ')" class="text-[10px] font-bold ' + saveColor + '">' + saveText + '</button>' +
-                '</div>' +
-                '<button onclick="openPostMunicipal(' + idx + ')" class="px-2 py-1 rounded-lg bg-white/[0.08] border border-sky-300/35 text-[8.5px] font-bold text-sky-300 hover:bg-cyan-300 hover:text-black transition-colors">' +
-                  '📍 Escalate' +
-                '</button>' +
-              '</div>' +
+              '<div class="flex items-center justify-between pt-1 border-t border-white/[0.08]"><div class="flex items-center gap-2.5"><button onclick="togglePostLike(' + idx + ')" class="flex items-center gap-1 text-[10px] font-bold ' + (p.liked ? "text-rose-500" : "text-slate-300") + '"><span>' + (p.liked ? "❤️" : "🤍") + '</span><span>' + p.likes + '</span></button><button onclick="openCommentsOverlay(' + idx + ')" class="flex items-center gap-1 text-[10px] font-bold text-cyan-300"><span>💬</span><span>' + p.comments.length + '</span></button><button onclick="togglePostSave(' + idx + ')" class="text-[10px] font-bold ' + (p.saved ? "text-amber-300" : "text-slate-400") + '">' + (p.saved ? "🔖 Saved" : "📑 Save") + '</button></div><button onclick="openPostMunicipal(' + idx + ')" class="px-2 py-1 rounded-lg bg-white/[0.08] border border-sky-300/35 text-[8.5px] font-bold text-sky-300 hover:bg-cyan-300 hover:text-black transition-colors">📍 Escalate</button></div>' +
             '</div>';
         });
-
-        container.innerHTML =
-          '<div class="p-3 space-y-3">' +
-            '<div onclick="openPhoneOverlay(\'scan\')" class="cursor-pointer rounded-2xl p-4 bg-gradient-to-br from-[#07182E] via-[#1B1646] to-[#3B1246] border border-cyan-300/65 text-center shadow-lg hover:scale-[1.01] transition-transform">' +
-              '<div class="text-lg font-black text-white tracking-tight">' + escapeHtml(tr.scan) + '</div>' +
-              '<div class="text-[9.5px] text-cyan-200 mt-0.5">Live Gemini 3.5 Verification • Anti-Fake AI Scan</div>' +
-              '<div class="mt-2.5 inline-block px-3.5 py-1.5 rounded-full bg-gradient-to-r from-cyan-300 to-pink-400 text-black font-black text-[10px] shadow">' + escapeHtml(tr.upload) + '</div>' +
-            '</div>' +
-            '<div onclick="openDefaultMunicipal()" class="cursor-pointer rounded-2xl bg-white/[0.06] border border-sky-300/40 p-2.5 flex items-center justify-between hover:border-cyan-300 transition-colors">' +
-              '<div class="flex items-center gap-2">' +
-                '<span class="text-base">🏛</span>' +
-                '<div>' +
-                  '<div class="text-[10px] font-bold text-white">Contact Municipal Authority</div>' +
-                  '<div class="text-[8.5px] text-slate-300">1912 Call, WhatsApp, SMS &amp; Govt Portal</div>' +
-                '</div>' +
-              '</div>' +
-              '<span class="text-[9px] font-black text-cyan-300">OPEN ➔</span>' +
-            '</div>' +
-            '<div class="text-[11px] font-extrabold text-white px-0.5">' + escapeHtml(tr.feed) + '</div>' +
-            postsHtml +
-          '</div>';
+        container.innerHTML = '<div class="p-3 space-y-3"><div onclick="openPhoneOverlay(\'scan\')" class="cursor-pointer rounded-2xl p-4 bg-gradient-to-br from-[#07182E] via-[#1B1646] to-[#3B1246] border border-cyan-300/65 text-center shadow-lg hover:scale-[1.01] transition-transform"><div class="text-lg font-black text-white tracking-tight">' + escapeHtml(tr.scan) + '</div><div class="text-[9.5px] text-cyan-200 mt-0.5">Live Gemini 3.5 Verification • Anti-Fake AI Scan</div><div class="mt-2.5 inline-block px-3.5 py-1.5 rounded-full bg-gradient-to-r from-cyan-300 to-pink-400 text-black font-black text-[10px] shadow">' + escapeHtml(tr.upload) + '</div></div><div onclick="openDefaultMunicipal()" class="cursor-pointer rounded-2xl bg-white/[0.06] border border-sky-300/40 p-2.5 flex items-center justify-between hover:border-cyan-300 transition-colors"><div class="flex items-center gap-2"><span class="text-base">🏛</span><div><div class="text-[10px] font-bold text-white">Contact Municipal Authority</div><div class="text-[8.5px] text-slate-300">1912 Call, WhatsApp, SMS &amp; Govt Portal</div></div></div><span class="text-[9px] font-black text-cyan-300">OPEN ➔</span></div><div class="text-[11px] font-extrabold text-white px-0.5">' + escapeHtml(tr.feed) + '</div>' + postsHtml + '</div>';
       } else if (sim.tab === 1) {
         const r = sim.reels[sim.activeReelIndex];
-        const barClass = sim.reelPaused ? "w-1/2" : "reel-progress-anim";
-        const centerEmoji = sim.reelPaused ? "⏸️" : r.visualEmoji;
-        const centerStatus = sim.reelPaused ? "Paused (Tap to Resume)" : "Playing Smooth 60fps Stream";
-        const likeEmoji = r.liked ? "❤️" : "🤍";
-        const saveBorder = r.saved ? "border-amber-300" : "border-white/20";
-        const saveIcon = r.saved ? "🔖" : "📑";
-        const saveTextCol = r.saved ? "text-amber-300" : "text-white";
-        const saveLbl = r.saved ? "Saved" : "Save";
-
-        container.innerHTML =
-          '<div id="reelCardBox" ondblclick="doubleTapReel()" onclick="toggleReelPause()" class="h-full min-h-[485px] p-3.5 bg-gradient-to-b ' + r.gradient + ' flex flex-col justify-between relative cursor-pointer overflow-hidden">' +
-            '<div class="space-y-2 z-10">' +
-              '<div class="w-full h-1 rounded-full bg-white/15 overflow-hidden">' +
-                '<div class="h-full bg-cyan-300 ' + barClass + '"></div>' +
-              '</div>' +
-              '<div class="flex items-center justify-between">' +
-                '<span class="px-2.5 py-0.5 rounded-full bg-black/60 border border-cyan-300/40 text-cyan-200 text-[9px] font-bold">▶ EcoClips • 1080p 60fps</span>' +
-                '<button onclick="event.stopPropagation(); nextReel()" class="px-2.5 py-0.5 rounded-full bg-cyan-300 text-black font-black text-[9px]">Next Reel ↻</button>' +
-              '</div>' +
-            '</div>' +
-            '<div class="my-auto text-center space-y-2 z-10 relative">' +
-              '<div id="reelHeartBurst" class="hidden absolute inset-0 flex items-center justify-center pointer-events-none">' +
-                '<span class="text-6xl heart-burst-anim">❤️</span>' +
-              '</div>' +
-              '<div class="w-16 h-16 mx-auto rounded-full bg-black/50 border border-cyan-300/55 flex items-center justify-center text-2xl shadow-lg">' + centerEmoji + '</div>' +
-              '<div class="text-xs font-extrabold text-white px-4">' + centerStatus + '</div>' +
-              '<div class="text-[9px] text-cyan-300">Double-tap anywhere to Like ❤️</div>' +
-            '</div>' +
-            '<div class="flex items-end justify-between gap-2 z-10">' +
-              '<div class="space-y-1 flex-1 min-w-0">' +
-                '<div class="flex items-center gap-1.5">' +
-                  '<span class="text-[11px] font-black text-white">@' + escapeHtml(r.author) + '</span>' +
-                  '<span class="px-1.5 py-0.5 rounded bg-emerald-400/20 text-emerald-300 text-[8px] font-bold">AI +' + r.points + ' PTS</span>' +
-                '</div>' +
-                '<p class="text-[9.5px] text-slate-200 leading-snug">' + escapeHtml(r.caption) + '</p>' +
-                '<div class="text-[8.5px] text-cyan-300 truncate">📍 ' + escapeHtml(r.location) + '</div>' +
-              '</div>' +
-              '<div onclick="event.stopPropagation()" class="flex flex-col items-center gap-2.5 shrink-0">' +
-                '<button onclick="toggleReelLike()" class="flex flex-col items-center">' +
-                  '<div class="w-9 h-9 rounded-full bg-black/60 border border-white/20 flex items-center justify-center text-sm">' + likeEmoji + '</div>' +
-                  '<span class="text-[9px] font-bold text-white mt-0.5">' + r.likes + '</span>' +
-                '</button>' +
-                '<button onclick="toggleReelSave()" class="flex flex-col items-center">' +
-                  '<div class="w-9 h-9 rounded-full bg-black/60 border ' + saveBorder + ' flex items-center justify-center text-sm">' + saveIcon + '</div>' +
-                  '<span class="text-[8px] font-bold ' + saveTextCol + ' mt-0.5">' + saveLbl + '</span>' +
-                '</button>' +
-              '</div>' +
-            '</div>' +
-          '</div>';
+        container.innerHTML = '<div id="reelCardBox" ondblclick="doubleTapReel()" onclick="toggleReelPause()" class="h-full min-h-[485px] p-3.5 bg-gradient-to-b ' + r.gradient + ' flex flex-col justify-between relative cursor-pointer overflow-hidden"><div class="space-y-2 z-10"><div class="w-full h-1 rounded-full bg-white/15 overflow-hidden"><div class="h-full bg-cyan-300 ' + (sim.reelPaused ? "w-1/2" : "reel-progress-anim") + '"></div></div><div class="flex items-center justify-between"><span class="px-2.5 py-0.5 rounded-full bg-black/60 border border-cyan-300/40 text-cyan-200 text-[9px] font-bold">▶ EcoClips • 1080p 60fps</span><button onclick="event.stopPropagation(); nextReel()" class="px-2.5 py-0.5 rounded-full bg-cyan-300 text-black font-black text-[9px]">Next Reel ↻</button></div></div><div class="my-auto text-center space-y-2 z-10 relative"><div id="reelHeartBurst" class="hidden absolute inset-0 flex items-center justify-center pointer-events-none"><span class="text-6xl heart-burst-anim">❤️</span></div><div class="w-16 h-16 mx-auto rounded-full bg-black/50 border border-cyan-300/55 flex items-center justify-center text-2xl shadow-lg">' + (sim.reelPaused ? "⏸️" : r.visualEmoji) + '</div><div class="text-xs font-extrabold text-white px-4">' + (sim.reelPaused ? "Paused (Tap to Resume)" : "Playing Smooth 60fps Stream") + '</div><div class="text-[9px] text-cyan-300">Double-tap anywhere to Like ❤️</div></div><div class="flex items-end justify-between gap-2 z-10"><div class="space-y-1 flex-1 min-w-0"><div class="flex items-center gap-1.5"><span class="text-[11px] font-black text-white">@' + escapeHtml(r.author) + '</span><span class="px-1.5 py-0.5 rounded bg-emerald-400/20 text-emerald-300 text-[8px] font-bold">AI +' + r.points + ' PTS</span></div><p class="text-[9.5px] text-slate-200 leading-snug">' + escapeHtml(r.caption) + '</p><div class="text-[8.5px] text-cyan-300 truncate">📍 ' + escapeHtml(r.location) + '</div></div><div onclick="event.stopPropagation()" class="flex flex-col items-center gap-2.5 shrink-0"><button onclick="toggleReelLike()" class="flex flex-col items-center"><div class="w-9 h-9 rounded-full bg-black/60 border border-white/20 flex items-center justify-center text-sm">' + (r.liked ? "❤️" : "🤍") + '</div><span class="text-[9px] font-bold text-white mt-0.5">' + r.likes + '</span></button><button onclick="toggleReelSave()" class="flex flex-col items-center"><div class="w-9 h-9 rounded-full bg-black/60 border ' + (r.saved ? "border-amber-300" : "border-white/20") + ' flex items-center justify-center text-sm">' + (r.saved ? "🔖" : "📑") + '</div><span class="text-[8px] font-bold ' + (r.saved ? "text-amber-300" : "text-white") + ' mt-0.5">' + (r.saved ? "Saved" : "Save") + '</span></button></div></div></div>';
       } else if (sim.tab === 2) {
         let msgsHtml = "";
-        sim.aiMessages.forEach((m) => {
-          const align = m.isUser ? "justify-end" : "justify-start";
-          const bubble = m.isUser
-            ? "bg-indigo-600 text-white font-medium"
-            : "bg-white/[0.07] border border-cyan-300/30 text-slate-100";
-          msgsHtml +=
-            '<div class="flex ' + align + '">' +
-              '<div class="max-w-[85%] rounded-2xl px-3 py-2 text-[10px] leading-relaxed ' + bubble + '">' + escapeHtml(m.text) + '</div>' +
-            '</div>';
-        });
-
-        container.innerHTML =
-          '<div class="p-3 h-full flex flex-col justify-between space-y-2">' +
-            '<div class="flex items-center justify-between">' +
-              '<div class="text-xs font-black text-white">🤖 Eco Help AI <span class="text-[9px] text-cyan-300 font-bold">(Gemini 3.5)</span></div>' +
-              '<span class="text-[8.5px] text-emerald-300 font-bold">● Online</span>' +
-            '</div>' +
-            '<div id="aiChatScroll" class="flex-1 overflow-y-auto no-scrollbar space-y-2 py-1">' + msgsHtml + '</div>' +
-            '<div class="space-y-1.5">' +
-              '<div class="flex flex-wrap gap-1">' +
-                '<button onclick="sendAiPrompt(\'How do I earn +25 PTS?\')" class="px-2 py-1 rounded-full bg-white/[0.08] border border-cyan-300/35 text-[8.5px] text-cyan-200 font-semibold">+25 PTS Rules</button>' +
-                '<button onclick="sendAiPrompt(\'Telugu lo cheppu\')" class="px-2 py-1 rounded-full bg-white/[0.08] border border-pink-300/35 text-[8.5px] text-pink-200 font-semibold">తెలుగు Help</button>' +
-                '<button onclick="sendAiPrompt(\'Municipal 1912 complaint\')" class="px-2 py-1 rounded-full bg-white/[0.08] border border-amber-300/35 text-[8.5px] text-amber-200 font-semibold">1912 Escalation</button>' +
-              '</div>' +
-              '<form onsubmit="event.preventDefault(); handleAiFormSubmit();" class="flex gap-1.5">' +
-                '<input id="simAiInput" type="text" placeholder="Ask Eco Help AI..." class="flex-1 px-3 py-1.5 rounded-full bg-white/[0.07] border border-white/15 text-[10px] text-white focus:outline-none focus:border-cyan-300" />' +
-                '<button type="submit" class="w-7 h-7 rounded-full bg-cyan-300 text-black font-black text-xs flex items-center justify-center shrink-0">➔</button>' +
-              '</form>' +
-            '</div>' +
-          '</div>';
-
-        setTimeout(() => {
-          const sc = document.getElementById("aiChatScroll");
-          if (sc) sc.scrollTop = sc.scrollHeight;
-        }, 20);
+        sim.aiMessages.forEach((m) => { msgsHtml += '<div class="flex ' + (m.isUser ? "justify-end" : "justify-start") + '"><div class="max-w-[85%] rounded-2xl px-3 py-2 text-[10px] leading-relaxed ' + (m.isUser ? "bg-indigo-600 text-white font-medium" : "bg-white/[0.07] border border-cyan-300/30 text-slate-100") + '">' + escapeHtml(m.text) + '</div></div>'; });
+        container.innerHTML = '<div class="p-3 h-full flex flex-col justify-between space-y-2"><div class="flex items-center justify-between"><div class="text-xs font-black text-white">🤖 Eco Help AI <span class="text-[9px] text-cyan-300 font-bold">(Gemini 3.5)</span></div><span class="text-[8.5px] text-emerald-300 font-bold">● Online</span></div><div id="aiChatScroll" class="flex-1 overflow-y-auto no-scrollbar space-y-2 py-1">' + msgsHtml + '</div><div class="space-y-1.5"><div class="flex flex-wrap gap-1"><button onclick="sendAiPrompt(\'How do I earn +25 PTS?\')" class="px-2 py-1 rounded-full bg-white/[0.08] border border-cyan-300/35 text-[8.5px] text-cyan-200 font-semibold">+25 PTS Rules</button><button onclick="sendAiPrompt(\'Telugu lo cheppu\')" class="px-2 py-1 rounded-full bg-white/[0.08] border border-pink-300/35 text-[8.5px] text-pink-200 font-semibold">తెలుగు Help</button><button onclick="sendAiPrompt(\'Municipal 1912 complaint\')" class="px-2 py-1 rounded-full bg-white/[0.08] border border-amber-300/35 text-[8.5px] text-amber-200 font-semibold">1912 Escalation</button></div><form onsubmit="event.preventDefault(); handleAiFormSubmit();" class="flex gap-1.5"><input id="simAiInput" type="text" placeholder="Ask Eco Help AI..." class="flex-1 px-3 py-1.5 rounded-full bg-white/[0.07] border border-white/15 text-[10px] text-white focus:outline-none focus:border-cyan-300" /><button type="submit" class="w-7 h-7 rounded-full bg-cyan-300 text-black font-black text-xs flex items-center justify-center shrink-0">➔</button></form></div></div>';
+        setTimeout(() => { const sc = document.getElementById("aiChatScroll"); if (sc) sc.scrollTop = sc.scrollHeight; }, 20);
       } else if (sim.tab === 3) {
-        const vouchers = [
-          { title: "Demo Instant Eco Badge", badge: "Simulator Special • Instant Unlock", cost: 100 },
-          { title: "Direct UPI Cash Payout", badge: "₹50 Bank Credit", cost: 500 },
-          { title: "Amazon Pay Gift Voucher", badge: "₹100 Shopping Code", cost: 1000 },
-          { title: "Executive Mega UPI Cash", badge: "₹250 Direct Transfer", cost: 2500 }
-        ];
-
+        const vouchers = [{ title: "Demo Instant Eco Badge", badge: "Simulator Special • Instant Unlock", cost: 100 }, { title: "Direct UPI Cash Payout", badge: "₹50 Bank Credit", cost: 500 }, { title: "Amazon Pay Gift Voucher", badge: "₹100 Shopping Code", cost: 1000 }, { title: "Executive Mega UPI Cash", badge: "₹250 Direct Transfer", cost: 2500 }];
         let cardsHtml = "";
-        vouchers.forEach((v, vIdx) => {
-          const canAfford = sim.points >= v.cost;
-          const btnStyle = canAfford ? "bg-cyan-300 text-black hover:bg-cyan-200" : "bg-slate-800 text-slate-400";
-          cardsHtml +=
-            '<div class="rounded-2xl bg-white/[0.06] border border-white/15 p-2.5 flex items-center justify-between gap-2">' +
-              '<div>' +
-                '<div class="text-[10px] font-bold text-white">' + escapeHtml(v.title) + '</div>' +
-                '<div class="text-[9px] font-bold text-amber-300">' + escapeHtml(v.badge) + '</div>' +
-              '</div>' +
-              '<button onclick="redeemVoucherByIndex(' + vIdx + ')" class="px-2.5 py-1.5 rounded-xl font-black text-[9px] shrink-0 ' + btnStyle + '">' + v.cost + ' PTS</button>' +
-            '</div>';
-        });
-
-        container.innerHTML =
-          '<div class="p-3 space-y-2.5">' +
-            '<div class="rounded-2xl bg-gradient-to-r from-[#081C36] to-[#341145] border border-amber-300/50 p-3.5 flex items-center justify-between">' +
-              '<div>' +
-                '<div class="text-[9px] text-slate-200">Available Cyber Balance</div>' +
-                '<div class="text-xl font-black text-white">' + sim.points + ' PTS</div>' +
-              '</div>' +
-              '<span class="text-2xl">🏆</span>' +
-            '</div>' +
-            '<div class="text-[9px] text-slate-300 px-0.5">Tip: Run an AI Scan (+25 PTS) or claim Referral (+15 PTS) to boost balance!</div>' +
-            cardsHtml +
-          '</div>';
+        vouchers.forEach((v, vIdx) => { const canAfford = sim.points >= v.cost; cardsHtml += '<div class="rounded-2xl bg-white/[0.06] border border-white/15 p-2.5 flex items-center justify-between gap-2"><div><div class="text-[10px] font-bold text-white">' + escapeHtml(v.title) + '</div><div class="text-[9px] font-bold text-amber-300">' + escapeHtml(v.badge) + '</div></div><button onclick="redeemVoucherByIndex(' + vIdx + ')" class="px-2.5 py-1.5 rounded-xl font-black text-[9px] shrink-0 ' + (canAfford ? "bg-cyan-300 text-black hover:bg-cyan-200" : "bg-slate-800 text-slate-400") + '">' + v.cost + ' PTS</button></div>'; });
+        container.innerHTML = '<div class="p-3 space-y-2.5"><div class="rounded-2xl bg-gradient-to-r from-[#081C36] to-[#341145] border border-amber-300/50 p-3.5 flex items-center justify-between"><div><div class="text-[9px] text-slate-200">Available Cyber Balance</div><div class="text-xl font-black text-white">' + sim.points + ' PTS</div></div><span class="text-2xl">🏆</span></div><div class="text-[9px] text-slate-300 px-0.5">Tip: Run an AI Scan (+25 PTS) or claim Referral (+15 PTS) to boost balance!</div>' + cardsHtml + '</div>';
       } else if (sim.tab === 4) {
         const savedCount = sim.posts.filter((p) => p.saved).length + sim.reels.filter((r) => r.saved).length;
         const langs = ["English", "Telugu", "Hindi", "Tamil"];
         let langBtns = "";
-        langs.forEach((l) => {
-          const btnClass = sim.language === l ? "bg-cyan-300 text-black" : "bg-white/[0.09] text-white";
-          langBtns += '<button onclick="setSimLanguage(\'' + l + '\')" class="py-1.5 rounded-lg text-[9px] font-extrabold ' + btnClass + '">' + l + '</button>';
-        });
-
-        container.innerHTML =
-          '<div class="p-3 space-y-3 text-center">' +
-            '<div class="pt-1">' +
-              '<div class="w-14 h-14 mx-auto rounded-full bg-gradient-to-tr from-pink-500 to-cyan-300 p-0.5">' +
-                '<div class="w-full h-full rounded-full bg-[#071324] flex items-center justify-center text-lg font-black text-white">E</div>' +
-              '</div>' +
-              '<div class="text-sm font-black text-white mt-1.5">Eco Warrior</div>' +
-              '<div class="text-[10px] text-cyan-300">@eco_civic • Active Guardian</div>' +
-            '</div>' +
-            '<div class="grid grid-cols-3 gap-1.5 rounded-2xl bg-white/[0.06] border border-white/15 p-2.5">' +
-              '<div><div class="text-xs font-black text-cyan-300">128</div><div class="text-[8.5px] text-slate-300">Supporters</div></div>' +
-              '<div><div class="text-xs font-black text-amber-300">' + sim.points + '</div><div class="text-[8.5px] text-slate-300">PTS Balance</div></div>' +
-              '<div><div class="text-xs font-black text-emerald-300">' + savedCount + '</div><div class="text-[8.5px] text-slate-300">Saved Clips</div></div>' +
-            '</div>' +
-            '<div class="rounded-2xl bg-white/[0.06] border border-cyan-300/30 p-2.5 text-left space-y-2">' +
-              '<div class="text-[10px] font-bold text-cyan-300">🌐 Live App Language Switcher</div>' +
-              '<div class="grid grid-cols-4 gap-1">' + langBtns + '</div>' +
-            '</div>' +
-            '<button onclick="openDownloadModal()" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-cyan-300 to-pink-400 text-black font-black text-[10px]">Install Full v3.3.1 Android APK ➔</button>' +
-          '</div>';
+        langs.forEach((l) => { langBtns += '<button onclick="setSimLanguage(\'' + l + '\')" class="py-1.5 rounded-lg text-[9px] font-extrabold ' + (sim.language === l ? "bg-cyan-300 text-black" : "bg-white/[0.09] text-white") + '">' + l + '</button>'; });
+        container.innerHTML = '<div class="p-3 space-y-3 text-center"><div class="pt-1"><div class="w-14 h-14 mx-auto rounded-full bg-gradient-to-tr from-pink-500 to-cyan-300 p-0.5"><div class="w-full h-full rounded-full bg-[#071324] flex items-center justify-center text-lg font-black text-white">E</div></div><div class="text-sm font-black text-white mt-1.5">Eco Warrior</div><div class="text-[10px] text-cyan-300">@eco_civic • Active Guardian</div></div><div class="grid grid-cols-3 gap-1.5 rounded-2xl bg-white/[0.06] border border-white/15 p-2.5"><div><div class="text-xs font-black text-cyan-300">128</div><div class="text-[8.5px] text-slate-300">Supporters</div></div><div><div class="text-xs font-black text-amber-300">' + sim.points + '</div><div class="text-[8.5px] text-slate-300">PTS Balance</div></div><div><div class="text-xs font-black text-emerald-300">' + savedCount + '</div><div class="text-[8.5px] text-slate-300">Saved Clips</div></div></div><div class="rounded-2xl bg-white/[0.06] border border-cyan-300/30 p-2.5 text-left space-y-2"><div class="text-[10px] font-bold text-cyan-300">🌐 Live App Language Switcher</div><div class="grid grid-cols-4 gap-1">' + langBtns + '</div></div><button onclick="openDownloadModal()" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-cyan-300 to-pink-400 text-black font-black text-[10px]">Install Full v3.5.0 Android APK ➔</button></div>';
       }
     }
 
@@ -1563,212 +744,67 @@
     function openPostMunicipal(idx) { openPhoneOverlay("municipal", sim.posts[idx].location); }
     function openDefaultMunicipal() { openPhoneOverlay("municipal", "Polipalle Main Road, Bhogapuram, AP"); }
     function toggleReelPause() { sim.reelPaused = !sim.reelPaused; renderPhoneScreen(); }
-    function doubleTapReel() {
-      const r = sim.reels[sim.activeReelIndex];
-      if (!r.liked) { r.liked = true; r.likes += 1; }
-      renderPhoneScreen();
-      const burst = document.getElementById("reelHeartBurst");
-      if (burst) { burst.classList.remove("hidden"); setTimeout(() => burst.classList.add("hidden"), 750); }
-    }
+    function doubleTapReel() { const r = sim.reels[sim.activeReelIndex]; if (!r.liked) { r.liked = true; r.likes += 1; } renderPhoneScreen(); const burst = document.getElementById("reelHeartBurst"); if (burst) { burst.classList.remove("hidden"); setTimeout(() => burst.classList.add("hidden"), 750); } }
     function toggleReelLike() { const r = sim.reels[sim.activeReelIndex]; r.liked = !r.liked; r.likes += r.liked ? 1 : -1; renderPhoneScreen(); }
     function toggleReelSave() { const r = sim.reels[sim.activeReelIndex]; r.saved = !r.saved; renderPhoneScreen(); showSimToast("🔖", r.saved ? "Clip Saved!" : "Unsaved", r.saved ? "View count in Profile > Saved Clips" : "Removed from Saved"); }
     function nextReel() { sim.activeReelIndex = (sim.activeReelIndex + 1) % sim.reels.length; sim.reelPaused = false; renderPhoneScreen(); }
-
-    function handleAiFormSubmit() {
-      const inp = document.getElementById("simAiInput");
-      if (inp && inp.value.trim()) { const val = inp.value.trim(); inp.value = ""; sendAiPrompt(val); }
-    }
+    function handleAiFormSubmit() { const inp = document.getElementById("simAiInput"); if (inp && inp.value.trim()) { const val = inp.value.trim(); inp.value = ""; sendAiPrompt(val); } }
     function sendAiPrompt(text) {
-      sim.aiMessages.push({ isUser: true, text: text });
-      const low = text.toLowerCase();
+      sim.aiMessages.push({ isUser: true, text }); const low = text.toLowerCase();
       let reply = "Gemini 3.5 AI verifies real outdoor cleanups (+25 PTS for 3-step photos, +20 PTS for 60fps videos) and blocks fake/AI images automatically!";
-      if (low.includes("telugu")) {
-        reply = "నమస్కారం! మీరు నిజమైన చెత్తను శుభ్రం చేసిన Before & After ఫోటోలు అప్‌లోడ్ చేస్తే Gemini AI వెరిఫై చేసి +25 PTS ఇస్తుంది. 1912 ద్వారా మున్సిపాలిటీకి కూడా కంప్లైంట్ పంపవచ్చు!";
-      } else if (low.includes("1912") || low.includes("municipal")) {
-        reply = "Tap 'Contact Municipal Authority' on Home to dial 1912, send a WhatsApp grievance with GPS coordinates, or submit directly to the Swachhata Portal.";
-      } else if (low.includes("25") || low.includes("earn")) {
-        reply = "1) Tap SCAN & CLEAN on Home -> 2) Capture Step 1 (Before) & Step 3 (After) -> 3) Pass Gemini 3.5 Forensic Scan to unbox +25 PTS!";
-      }
-      sim.aiMessages.push({ isUser: false, text: reply });
-      renderPhoneScreen();
+      if (low.includes("telugu")) reply = "నమస్కారం! మీరు నిజమైన చెత్తను శుభ్రం చేసిన Before & After ఫోటోలు అప్‌లోడ్ చేస్తే Gemini AI వెరిఫై చేసి +25 PTS ఇస్తుంది. 1912 ద్వారా మున్సిపాలిటీకి కూడా కంప్లైంట్ పంపవచ్చు!";
+      else if (low.includes("1912") || low.includes("municipal")) reply = "Tap 'Contact Municipal Authority' on Home to dial 1912, send a WhatsApp grievance with GPS coordinates, or submit directly to the Swachhata Portal.";
+      else if (low.includes("25") || low.includes("earn")) reply = "1) Tap SCAN & CLEAN on Home -> 2) Capture Step 1 (Before) & Step 3 (After) -> 3) Pass Gemini 3.5 Forensic Scan to unbox +25 PTS!";
+      sim.aiMessages.push({ isUser: false, text: reply }); renderPhoneScreen();
     }
-
     function redeemVoucherByIndex(vIdx) {
-      const vouchers = [
-        { title: "Demo Instant Eco Badge", cost: 100 },
-        { title: "Direct UPI Cash Payout", cost: 500 },
-        { title: "Amazon Pay Gift Voucher", cost: 1000 },
-        { title: "Executive Mega UPI Cash", cost: 2500 }
-      ];
-      const v = vouchers[vIdx];
-      if (!v) return;
-      if (sim.points >= v.cost) {
-        sim.points -= v.cost; updateSimHeaderAndNav(); renderPhoneScreen();
-        showSimToast("🎉", "Reward Claimed!", v.title + " unlocked (-" + v.cost + " PTS)");
-      } else {
-        showSimToast("⚠️", "Insufficient PTS", "Need " + (v.cost - sim.points) + " more PTS. Try AI Scan!");
-      }
+      const vouchers = [{ title: "Demo Instant Eco Badge", cost: 100 }, { title: "Direct UPI Cash Payout", cost: 500 }, { title: "Amazon Pay Gift Voucher", cost: 1000 }, { title: "Executive Mega UPI Cash", cost: 2500 }];
+      const v = vouchers[vIdx]; if (!v) return;
+      if (sim.points >= v.cost) { sim.points -= v.cost; updateSimHeaderAndNav(); renderPhoneScreen(); showSimToast("🎉", "Reward Claimed!", v.title + " unlocked (-" + v.cost + " PTS)"); }
+      else showSimToast("⚠️", "Insufficient PTS", "Need " + (v.cost - sim.points) + " more PTS. Try AI Scan!");
     }
-
     function setSimLanguage(lang) { sim.language = lang; updateSimHeaderAndNav(); renderPhoneScreen(); showSimToast("🌐", "Language Updated", "Switched live UI to " + lang); }
-    function submitSimComment(postIdx) {
-      const inp = document.getElementById("simComInp");
-      const v = inp ? inp.value.trim() : "";
-      if (v) { sim.posts[postIdx].comments.push({ user: "Eco Warrior", text: v }); openCommentsOverlay(postIdx); renderPhoneScreen(); }
-    }
-
+    function submitSimComment(postIdx) { const inp = document.getElementById("simComInp"); const v = inp ? inp.value.trim() : ""; if (v) { sim.posts[postIdx].comments.push({ user: "Eco Warrior", text: v }); openCommentsOverlay(postIdx); renderPhoneScreen(); } }
     function openCommentsOverlay(postIdx) {
-      const p = sim.posts[postIdx];
-      const modal = document.getElementById("phoneOverlayModal");
-      let listHtml = "";
-      p.comments.forEach((c) => {
-        listHtml += '<div class="rounded-xl bg-white/[0.08] p-2 text-left"><div class="text-[9.5px] font-bold text-cyan-300">' + escapeHtml(c.user) + '</div><div class="text-[9.5px] text-white">' + escapeHtml(c.text) + '</div></div>';
-      });
-      modal.innerHTML =
-        '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-white">💬 Comments (' + p.comments.length + ')</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕ Close</button></div>' +
-        '<div class="flex-1 overflow-y-auto no-scrollbar space-y-2 py-2.5">' + listHtml + '</div>' +
-        '<form onsubmit="event.preventDefault(); submitSimComment(' + postIdx + ');" class="flex gap-1.5 pt-1"><input id="simComInp" type="text" placeholder="Write a comment..." class="flex-1 px-3 py-1.5 rounded-full bg-white/[0.08] border border-white/15 text-[10px] text-white focus:outline-none focus:border-cyan-300" /><button type="submit" class="px-3 py-1.5 rounded-full bg-cyan-300 text-black font-black text-[10px]">Post</button></form>';
+      const p = sim.posts[postIdx]; const modal = document.getElementById("phoneOverlayModal"); let listHtml = "";
+      p.comments.forEach((c) => { listHtml += '<div class="rounded-xl bg-white/[0.08] p-2 text-left"><div class="text-[9.5px] font-bold text-cyan-300">' + escapeHtml(c.user) + '</div><div class="text-[9.5px] text-white">' + escapeHtml(c.text) + '</div></div>'; });
+      modal.innerHTML = '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-white">💬 Comments (' + p.comments.length + ')</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕ Close</button></div><div class="flex-1 overflow-y-auto no-scrollbar space-y-2 py-2.5">' + listHtml + '</div><form onsubmit="event.preventDefault(); submitSimComment(' + postIdx + ');" class="flex gap-1.5 pt-1"><input id="simComInp" type="text" placeholder="Write a comment..." class="flex-1 px-3 py-1.5 rounded-full bg-white/[0.08] border border-white/15 text-[10px] text-white focus:outline-none focus:border-cyan-300" /><button type="submit" class="px-3 py-1.5 rounded-full bg-cyan-300 text-black font-black text-[10px]">Post</button></form>';
       modal.classList.remove("hidden");
     }
-
     function openPhoneOverlay(type, extra) {
       const modal = document.getElementById("phoneOverlayModal");
-      if (type === "scan") {
-        modal.innerHTML =
-          '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-white">3-Step AI Verification</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div>' +
-          '<div class="py-3 space-y-3 text-left flex-1 flex flex-col justify-between">' +
-            '<div class="space-y-2">' +
-              '<div class="rounded-xl bg-white/[0.06] border border-cyan-300/40 p-2.5"><div class="text-[9px] text-cyan-300 font-bold">📍 Auto-GPS Location</div><div class="text-[10px] text-white font-semibold">Polipalle Main Road, Bhogapuram, AP</div></div>' +
-              '<div class="grid grid-cols-2 gap-2"><div class="rounded-xl bg-amber-950/40 border border-amber-400/35 p-2.5 text-center"><div class="text-xl">🗑️🧴</div><div class="text-[9px] font-bold text-amber-300 mt-1">Step 1: Before</div></div><div class="rounded-xl bg-emerald-950/40 border border-emerald-400/35 p-2.5 text-center"><div class="text-xl">✨🌿</div><div class="text-[9px] font-bold text-emerald-300 mt-1">Step 3: After</div></div></div>' +
-              '<p class="text-[9.5px] text-slate-300">Test how Gemini 3.5 Vision AI verifies genuine street cleanups vs. fake AI-generated images:</p>' +
-            '</div>' +
-            '<div class="space-y-2">' +
-              '<button onclick="runSimulatedAiScan(true)" class="w-full py-2.5 rounded-xl bg-cyan-300 text-black font-black text-[10px] shadow">✓ Scan Real Cleanup (+25 PTS)</button>' +
-              '<button onclick="runSimulatedAiScan(false)" class="w-full py-2 rounded-xl bg-white/[0.08] border border-rose-400/45 text-rose-300 font-bold text-[10px]">⚠️ Test Fake AI Image (0 PTS Reject)</button>' +
-            '</div>' +
-          '</div>';
-      } else if (type === "municipal") {
-        modal.innerHTML =
-          '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-white">🏛 Municipal Contact Hub</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div>' +
-          '<div class="py-3 space-y-2 text-left">' +
-            '<div class="text-[9.5px] text-cyan-300 font-bold">Area: ' + escapeHtml(extra || "Polipalle Main Road, Bhogapuram") + '</div>' +
-            '<div onclick="closePhoneOverlay(); showSimToast(\'📞\', \'Dialing 1912\', \'Connected to Municipal Sanitation Desk\')" class="cursor-pointer rounded-xl bg-white/[0.08] border border-emerald-400/40 p-2.5"><div class="text-[10px] font-bold text-white">1. Helpline (1912)</div><div class="text-[8.5px] text-slate-300">Direct municipal call</div></div>' +
-            '<div onclick="closePhoneOverlay(); showSimToast(\'💬\', \'WhatsApp Ready\', \'Official grievance letter + GPS attached\')" class="cursor-pointer rounded-xl bg-white/[0.08] border border-cyan-300/40 p-2.5"><div class="text-[10px] font-bold text-white">2. WhatsApp Grievance</div><div class="text-[8.5px] text-slate-300">Send photo/video evidence to officer</div></div>' +
-            '<div onclick="closePhoneOverlay(); showSimToast(\'🌐\', \'Swachhata Portal\', \'Opening official govt grievance desk\')" class="cursor-pointer rounded-xl bg-white/[0.08] border border-indigo-400/40 p-2.5"><div class="text-[10px] font-bold text-white">3. Swachhata Govt Portal</div><div class="text-[8.5px] text-slate-300">swachh.city integration</div></div>' +
-          '</div>';
-      } else if (type === "refer") {
-        const btnBg = sim.referralClaimed ? "bg-slate-800 text-slate-500" : "bg-amber-300 text-black";
-        const btnTxt = sim.referralClaimed ? "Referral Bonus Already Claimed ✓" : "Simulate Friend Sign-Up (+15 PTS 🎁)";
-        const disAttr = sim.referralClaimed ? "disabled" : "";
-        modal.innerHTML =
-          '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-amber-300">🤝 Refer &amp; Earn (+15 PTS)</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div>' +
-          '<div class="py-3 space-y-3 text-left">' +
-            '<p class="text-[10px] text-slate-200">Share your invite code or claim a friend\'s code to unlock a +15 PTS Gift Box!</p>' +
-            '<div class="rounded-xl bg-white/[0.08] border border-cyan-300 p-2.5 flex items-center justify-between"><div><div class="text-[8.5px] text-slate-300">Your Referral Code</div><div class="text-xs font-black text-cyan-300">' + escapeHtml(activeRefCode) + '</div></div><button onclick="copyReferralCode(); showSimToast(\'📨\', \'Code Copied!\', \'' + escapeHtml(activeRefCode) + ' ready to share\')" class="px-2.5 py-1 rounded-lg bg-cyan-300 text-black font-black text-[9px]">Copy</button></div>' +
-            '<button ' + disAttr + ' onclick="claimSimReferral()" class="w-full py-2.5 rounded-xl ' + btnBg + ' font-black text-[10px]">' + btnTxt + '</button>' +
-          '</div>';
-      } else if (type === "dms") {
+      if (type === "scan") modal.innerHTML = '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-white">3-Step AI Verification</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div><div class="py-3 space-y-3 text-left flex-1 flex flex-col justify-between"><div class="space-y-2"><div class="rounded-xl bg-white/[0.06] border border-cyan-300/40 p-2.5"><div class="text-[9px] text-cyan-300 font-bold">📍 Auto-GPS Location</div><div class="text-[10px] text-white font-semibold">Polipalle Main Road, Bhogapuram, AP</div></div><div class="grid grid-cols-2 gap-2"><div class="rounded-xl bg-amber-950/40 border border-amber-400/35 p-2.5 text-center"><div class="text-xl">🗑️🧴</div><div class="text-[9px] font-bold text-amber-300 mt-1">Step 1: Before</div></div><div class="rounded-xl bg-emerald-950/40 border border-emerald-400/35 p-2.5 text-center"><div class="text-xl">✨🌿</div><div class="text-[9px] font-bold text-emerald-300 mt-1">Step 3: After</div></div></div><p class="text-[9.5px] text-slate-300">Test how Gemini 3.5 Vision AI verifies genuine street cleanups vs. fake AI-generated images:</p></div><div class="space-y-2"><button onclick="runSimulatedAiScan(true)" class="w-full py-2.5 rounded-xl bg-cyan-300 text-black font-black text-[10px] shadow">✓ Scan Real Cleanup (+25 PTS)</button><button onclick="runSimulatedAiScan(false)" class="w-full py-2 rounded-xl bg-white/[0.08] border border-rose-400/45 text-rose-300 font-bold text-[10px]">⚠️ Test Fake AI Image (0 PTS Reject)</button></div></div>';
+      else if (type === "municipal") modal.innerHTML = '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-white">🏛 Municipal Contact Hub</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div><div class="py-3 space-y-2 text-left"><div class="text-[9.5px] text-cyan-300 font-bold">Area: ' + escapeHtml(extra || "Polipalle Main Road, Bhogapuram") + '</div><div onclick="closePhoneOverlay(); showSimToast(\'📞\', \'Dialing 1912\', \'Connected to Municipal Sanitation Desk\')" class="cursor-pointer rounded-xl bg-white/[0.08] border border-emerald-400/40 p-2.5"><div class="text-[10px] font-bold text-white">1. Helpline (1912)</div><div class="text-[8.5px] text-slate-300">Direct municipal call</div></div><div onclick="closePhoneOverlay(); showSimToast(\'💬\', \'WhatsApp Ready\', \'Official grievance letter + GPS attached\')" class="cursor-pointer rounded-xl bg-white/[0.08] border border-cyan-300/40 p-2.5"><div class="text-[10px] font-bold text-white">2. WhatsApp Grievance</div><div class="text-[8.5px] text-slate-300">Send photo/video evidence to officer</div></div><div onclick="closePhoneOverlay(); showSimToast(\'🌐\', \'Swachhata Portal\', \'Opening official govt grievance desk\')" class="cursor-pointer rounded-xl bg-white/[0.08] border border-indigo-400/40 p-2.5"><div class="text-[10px] font-bold text-white">3. Swachhata Govt Portal</div><div class="text-[8.5px] text-slate-300">swachh.city integration</div></div></div>';
+      else if (type === "refer") modal.innerHTML = '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-amber-300">🤝 Refer &amp; Earn (+15 PTS)</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div><div class="py-3 space-y-3 text-left"><p class="text-[10px] text-slate-200">Share your invite code or claim a friend\'s code to unlock a +15 PTS Gift Box!</p><div class="rounded-xl bg-white/[0.08] border border-cyan-300 p-2.5 flex items-center justify-between"><div><div class="text-[8.5px] text-slate-300">Your Referral Code</div><div class="text-xs font-black text-cyan-300">' + escapeHtml(activeRefCode) + '</div></div><button onclick="copyReferralCode(); showSimToast(\'📨\', \'Code Copied!\', \'' + escapeHtml(activeRefCode) + ' ready to share\')" class="px-2.5 py-1 rounded-lg bg-cyan-300 text-black font-black text-[9px]">Copy</button></div><button ' + (sim.referralClaimed ? "disabled" : "") + ' onclick="claimSimReferral()" class="w-full py-2.5 rounded-xl ' + (sim.referralClaimed ? "bg-slate-800 text-slate-500" : "bg-amber-300 text-black") + ' font-black text-[10px]">' + (sim.referralClaimed ? "Referral Bonus Already Claimed ✓" : "Simulate Friend Sign-Up (+15 PTS 🎁)") + '</button></div>';
+      else if (type === "dms") {
         let dmsHtml = "";
-        sim.dmChats.forEach((d, dIdx) => {
-          const actionLbl = d.hasVideo ? "Popup ▶" : "Chat";
-          dmsHtml += '<div onclick="openDmAction(' + dIdx + ')" class="cursor-pointer rounded-xl bg-white/[0.07] border border-cyan-300/30 p-2.5 flex items-center justify-between"><div><div class="text-[10px] font-bold text-white">' + escapeHtml(d.user) + ' <span class="text-sky-300">@' + escapeHtml(d.handle) + '</span></div><div class="text-[9px] text-slate-300 truncate max-w-[185px]">' + escapeHtml(d.lastMsg) + '</div></div><span class="px-2 py-1 rounded-lg bg-cyan-300 text-black font-black text-[8.5px]">' + actionLbl + '</span></div>';
-        });
-        modal.innerHTML =
-          '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-white">💬 Warrior Messages (v3.3.1)</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div>' +
-          '<div class="py-3 space-y-2 text-left">' + dmsHtml + '</div>';
-      } else if (type === "dmVideoPopup") {
-        modal.innerHTML =
-          '<div class="flex items-center justify-between pb-2 border-b border-white/15"><div><div class="text-xs font-black text-white">DM Video • Arjun Rao</div><div class="text-[9px] text-cyan-300">Large Popup Player • v3.3.1</div></div><button onclick="openPhoneOverlay(\'dms\')" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div>' +
-          '<div class="my-auto py-3 space-y-3">' +
-            '<div class="h-56 rounded-2xl bg-gradient-to-br from-cyan-950 via-slate-900 to-pink-950 border border-cyan-300/50 flex flex-col items-center justify-center p-4 text-center space-y-2"><div class="text-4xl">🎬♻️✨</div><div class="text-xs font-black text-white">Playing Cleanup Video in Popup</div><div class="text-[9.5px] text-cyan-200">Polipalle Road Cleanup • 1080p MP4</div></div>' +
-            '<div class="grid grid-cols-2 gap-2"><button onclick="openPhoneOverlay(\'dms\'); showSimToast(\'💾\', \'Video Saved!\', \'Saved to Gallery (Movies/EcoConnect)\')" class="py-2.5 rounded-xl bg-cyan-300 text-black font-black text-[10px]">⬇ Save to Gallery</button><button onclick="openPhoneOverlay(\'dms\')" class="py-2.5 rounded-xl bg-white/[0.1] border border-white/20 text-white font-bold text-[10px]">Done</button></div>' +
-          '</div>';
-      }
+        sim.dmChats.forEach((d, dIdx) => { dmsHtml += '<div onclick="openDmAction(' + dIdx + ')" class="cursor-pointer rounded-xl bg-white/[0.07] border border-cyan-300/30 p-2.5 flex items-center justify-between"><div><div class="text-[10px] font-bold text-white">' + escapeHtml(d.user) + ' <span class="text-sky-300">@' + escapeHtml(d.handle) + '</span></div><div class="text-[9px] text-slate-300 truncate max-w-[185px]">' + escapeHtml(d.lastMsg) + '</div></div><span class="px-2 py-1 rounded-lg bg-cyan-300 text-black font-black text-[8.5px]">' + (d.hasVideo ? "Popup ▶" : "Chat") + '</span></div>'; });
+        modal.innerHTML = '<div class="flex items-center justify-between pb-2 border-b border-white/15"><span class="text-xs font-black text-white">💬 Warrior Messages (v3.5.0)</span><button onclick="closePhoneOverlay()" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div><div class="py-3 space-y-2 text-left">' + dmsHtml + '</div>';
+      } else if (type === "dmVideoPopup") modal.innerHTML = '<div class="flex items-center justify-between pb-2 border-b border-white/15"><div><div class="text-xs font-black text-white">DM Video • Arjun Rao</div><div class="text-[9px] text-cyan-300">Large Popup Player • v3.5.0</div></div><button onclick="openPhoneOverlay(\'dms\')" class="text-xs text-slate-300 hover:text-white font-bold">✕</button></div><div class="my-auto py-3 space-y-3"><div class="h-56 rounded-2xl bg-gradient-to-br from-cyan-950 via-slate-900 to-pink-950 border border-cyan-300/50 flex flex-col items-center justify-center p-4 text-center space-y-2"><div class="text-4xl">🎬♻️✨</div><div class="text-xs font-black text-white">Playing Cleanup Video in Popup</div><div class="text-[9.5px] text-cyan-200">Polipalle Road Cleanup • 1080p MP4</div></div><div class="grid grid-cols-2 gap-2"><button onclick="openPhoneOverlay(\'dms\'); showSimToast(\'💾\', \'Video Saved!\', \'Saved to Gallery (Movies/EcoConnect)\')" class="py-2.5 rounded-xl bg-cyan-300 text-black font-black text-[10px]">⬇ Save to Gallery</button><button onclick="openPhoneOverlay(\'dms\')" class="py-2.5 rounded-xl bg-white/[0.1] border border-white/20 text-white font-bold text-[10px]">Done</button></div></div>';
       modal.classList.remove("hidden");
     }
-
-    function openDmAction(dIdx) {
-      const d = sim.dmChats[dIdx];
-      if (!d) return;
-      if (d.hasVideo) openPhoneOverlay("dmVideoPopup");
-      else { closePhoneOverlay(); showSimToast("💬", "Chat with " + d.user, d.lastMsg); }
-    }
-
+    function openDmAction(dIdx) { const d = sim.dmChats[dIdx]; if (!d) return; if (d.hasVideo) openPhoneOverlay("dmVideoPopup"); else { closePhoneOverlay(); showSimToast("💬", "Chat with " + d.user, d.lastMsg); } }
     function runSimulatedAiScan(isRealCleanup) {
       const modal = document.getElementById("phoneOverlayModal");
-      modal.innerHTML =
-        '<div class="my-auto text-center space-y-3 p-2">' +
-          '<div class="text-xs font-black text-cyan-300">✦ Gemini 3.5 Laser Scan...</div>' +
-          '<div class="h-32 rounded-2xl bg-[#071324] border border-cyan-300 relative overflow-hidden flex flex-col items-center justify-center">' +
-            '<div class="laser-bar absolute left-0 right-0 h-0.5 bg-cyan-300 shadow-[0_0_12px_#00E5FF]"></div>' +
-            '<div class="text-[10px] font-black text-white tracking-widest">NEURAL FORENSIC SCAN</div>' +
-            '<div class="text-[8.5px] text-sky-300 mt-1">Anti-AI &amp; Real Cleanup Verification</div>' +
-          '</div>' +
-          '<div class="text-[9.5px] text-slate-300">Analyzing pixel forensics &amp; Before/After delta...</div>' +
-        '</div>';
-
+      modal.innerHTML = '<div class="my-auto text-center space-y-3 p-2"><div class="text-xs font-black text-cyan-300">✦ Gemini 3.5 Laser Scan...</div><div class="h-32 rounded-2xl bg-[#071324] border border-cyan-300 relative overflow-hidden flex flex-col items-center justify-center"><div class="laser-bar absolute left-0 right-0 h-0.5 bg-cyan-300 shadow-[0_0_12px_#00E5FF]"></div><div class="text-[10px] font-black text-white tracking-widest">NEURAL FORENSIC SCAN</div><div class="text-[8.5px] text-sky-300 mt-1">Anti-AI &amp; Real Cleanup Verification</div></div><div class="text-[9.5px] text-slate-300">Analyzing pixel forensics &amp; Before/After delta...</div></div>';
       setTimeout(() => {
         if (isRealCleanup) {
-          sim.posts.unshift({
-            id: "post-" + Date.now(),
-            author: "Eco Warrior",
-            handle: "eco_civic",
-            location: "Polipalle Main Road, Bhogapuram, AP",
-            desc: "Live verified cleanup via EcoConnect Gold v3.3.1!",
-            points: 25,
-            aiVerified: true,
-            aiNote: "Gemini AI: Real outdoor cleanup verified & approved.",
-            slideIdx: 1,
-            slides: [
-              { label: "Step 1 • Before Litter", bg: "from-amber-950 via-slate-900 to-black", badge: "Before Litter Captured", emoji: "🗑️🧴" },
-              { label: "Step 3 • After Cleaned", bg: "from-emerald-950 via-teal-900 to-slate-950", badge: "Spot Verified Clean ✓", emoji: "✨🌿" }
-            ],
-            likes: 1, liked: true, saved: false, comments: []
-          });
+          sim.posts.unshift({ id: "post-" + Date.now(), author: "Eco Warrior", handle: "eco_civic", location: "Polipalle Main Road, Bhogapuram, AP", desc: "Live verified cleanup via EcoConnect Gold v3.5.0!", points: 25, aiVerified: true, aiNote: "Gemini AI: Real outdoor cleanup verified & approved.", slideIdx: 1, slides: [{ label: "Step 1 • Before Litter", bg: "from-amber-950 via-slate-900 to-black", badge: "Before Litter Captured", emoji: "🗑️🧴" }, { label: "Step 3 • After Cleaned", bg: "from-emerald-950 via-teal-900 to-slate-950", badge: "Spot Verified Clean ✓", emoji: "✨🌿" }], likes: 1, liked: true, saved: false, comments: [] });
           showGiftBoxModal("AI Verified Cleanup!", "3-Step cleanup approved by Gemini 3.5", 25);
-        } else {
-          closePhoneOverlay(); renderPhoneScreen();
-          showSimToast("🚫", "Posted with 0 PTS", "Gemini AI rejected synthetic/AI-generated image!");
-        }
+        } else { closePhoneOverlay(); renderPhoneScreen(); showSimToast("🚫", "Posted with 0 PTS", "Gemini AI rejected synthetic/AI-generated image!"); }
       }, 1600);
     }
-
     function claimSimReferral() { sim.referralClaimed = true; showGiftBoxModal("Referral Gift Box!", "Code " + activeRefCode + " verified!", 15); }
-    function showGiftBoxModal(title, sub, pts) {
-      const modal = document.getElementById("phoneOverlayModal");
-      modal.innerHTML =
-        '<div class="my-auto text-center space-y-3 p-3">' +
-          '<div class="text-sm font-black text-amber-300">⭐ ' + escapeHtml(title) + '</div>' +
-          '<div class="w-24 h-24 mx-auto rounded-full bg-amber-300/20 border-2 border-amber-300 flex items-center justify-center text-5xl gift-wobble">🎁</div>' +
-          '<div class="text-xs font-black text-emerald-300">+' + pts + ' CIVIC POINTS UNLOCKED!</div>' +
-          '<div class="text-[9.5px] text-slate-200">' + escapeHtml(sub) + '</div>' +
-          '<button onclick="collectSimGift(' + pts + ')" class="w-full py-2.5 rounded-xl bg-emerald-300 text-black font-black text-xs shadow-lg">Collect +' + pts + ' PTS ✓</button>' +
-        '</div>';
-    }
-    function collectSimGift(pts) {
-      sim.points += pts; closePhoneOverlay(); updateSimHeaderAndNav(); renderPhoneScreen();
-      showSimToast("✨", "Points Credited!", "+" + pts + " PTS added to Cyber Balance");
-    }
+    function showGiftBoxModal(title, sub, pts) { const modal = document.getElementById("phoneOverlayModal"); modal.innerHTML = '<div class="my-auto text-center space-y-3 p-3"><div class="text-sm font-black text-amber-300">⭐ ' + escapeHtml(title) + '</div><div class="w-24 h-24 mx-auto rounded-full bg-amber-300/20 border-2 border-amber-300 flex items-center justify-center text-5xl gift-wobble">🎁</div><div class="text-xs font-black text-emerald-300">+' + pts + ' CIVIC POINTS UNLOCKED!</div><div class="text-[9.5px] text-slate-200">' + escapeHtml(sub) + '</div><button onclick="collectSimGift(' + pts + ')" class="w-full py-2.5 rounded-xl bg-emerald-300 text-black font-black text-xs shadow-lg">Collect +' + pts + ' PTS ✓</button></div>'; }
+    function collectSimGift(pts) { sim.points += pts; closePhoneOverlay(); updateSimHeaderAndNav(); renderPhoneScreen(); showSimToast("✨", "Points Credited!", "+" + pts + " PTS added to Cyber Balance"); }
     function closePhoneOverlay() { document.getElementById("phoneOverlayModal").classList.add("hidden"); }
 
-    updateSimHeaderAndNav();
-    renderPhoneScreen();
+    updateSimHeaderAndNav(); renderPhoneScreen();
 
-    let tiltEnabled = true;
-    const phoneCard = document.getElementById("phoneTiltCard");
-    function togglePhoneTilt() {
-      tiltEnabled = !tiltEnabled;
-      document.getElementById("tiltToggleBtn").innerText = tiltEnabled ? "3D Tilt: ON" : "3D Tilt: OFF";
-      if (!tiltEnabled && phoneCard) phoneCard.style.transform = "rotateY(0deg) rotateX(0deg)";
-    }
+    let tiltEnabled = true; const phoneCard = document.getElementById("phoneTiltCard");
+    function togglePhoneTilt() { tiltEnabled = !tiltEnabled; document.getElementById("tiltToggleBtn").innerText = tiltEnabled ? "3D Tilt: ON" : "3D Tilt: OFF"; if (!tiltEnabled && phoneCard) phoneCard.style.transform = "rotateY(0deg) rotateX(0deg)"; }
     if (phoneCard && window.matchMedia("(pointer: fine)").matches) {
-      phoneCard.addEventListener("mousemove", (e) => {
-        if (!tiltEnabled) return;
-        const rect = phoneCard.getBoundingClientRect();
-        const x = (e.clientX - rect.left) / rect.width - 0.5;
-        const y = (e.clientY - rect.top) / rect.height - 0.5;
-        phoneCard.style.transform = "rotateY(" + (x * 10) + "deg) rotateX(" + (-y * 10) + "deg)";
-      });
+      phoneCard.addEventListener("mousemove", (e) => { if (!tiltEnabled) return; const rect = phoneCard.getBoundingClientRect(); phoneCard.style.transform = "rotateY(" + (((e.clientX - rect.left) / rect.width - 0.5) * 10) + "deg) rotateX(" + (-((e.clientY - rect.top) / rect.height - 0.5) * 10) + "deg)"; });
       phoneCard.addEventListener("mouseleave", () => { phoneCard.style.transform = "rotateY(0deg) rotateX(0deg)"; });
     }
 
@@ -1783,61 +819,20 @@
     termsModal.addEventListener("click", (e) => { if (e.target === termsModal) closeTermsModal(); });
 
     function triggerApkDownload() {
-      incrementDownloadCounter();
-      const feedback = document.getElementById("downloadFeedback");
-      if (DIRECT_APK_DOWNLOAD_URL) {
-        const link = document.createElement("a");
-        link.href = DIRECT_APK_DOWNLOAD_URL;
-        link.setAttribute("download", "app-debug.apk");
-        link.setAttribute("rel", "noopener noreferrer");
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-        feedback.innerText = "✓ Downloading app-debug.apk from v3.3.1 release!";
-      }
+      incrementDownloadCounter(); const feedback = document.getElementById("downloadFeedback");
+      const link = document.createElement("a"); link.href = DIRECT_APK_DOWNLOAD_URL; link.setAttribute("download", "app-debug.apk"); link.setAttribute("rel", "noopener noreferrer");
+      document.body.appendChild(link); link.click(); document.body.removeChild(link);
+      feedback.innerText = "✓ Downloading app-debug.apk from v3.5.0 release!";
     }
 
-    const COUNTER_NAMESPACE = "ecoconnect-gold-v3";
-    const COUNTER_KEY = "apk-downloads";
+    const COUNTER_NAMESPACE = "ecoconnect-gold-v3", COUNTER_KEY = "apk-downloads";
     let totalDownloads = 0;
+    function renderDownloadCounter(val) { totalDownloads = typeof val === "number" && val >= 0 ? val : 0; const formatted = totalDownloads.toLocaleString("en-IN"); ["heroDownloadCount", "sectionDownloadCount", "modalDownloadCount"].forEach((id) => { const el = document.getElementById(id); if (el) el.innerText = formatted; }); }
+    async function fetchRealDownloadCounter() { try { const res = await fetch("https://api.counterapi.dev/v1/" + COUNTER_NAMESPACE + "/" + COUNTER_KEY, { cache: "no-store" }); if (res.ok) { const data = await res.json(); renderDownloadCounter(data.count || 0); } else renderDownloadCounter(0); } catch (_e) { renderDownloadCounter(0); } }
+    async function incrementDownloadCounter() { renderDownloadCounter(totalDownloads + 1); try { const res = await fetch("https://api.counterapi.dev/v1/" + COUNTER_NAMESPACE + "/" + COUNTER_KEY + "/up", { cache: "no-store" }); if (res.ok) { const data = await res.json(); if (typeof data.count === "number") renderDownloadCounter(data.count); } } catch (_e) {} }
+    fetchRealDownloadCounter(); setInterval(fetchRealDownloadCounter, 15000);
 
-    function renderDownloadCounter(val) {
-      totalDownloads = typeof val === "number" && val >= 0 ? val : 0;
-      const formatted = totalDownloads.toLocaleString("en-IN");
-      ["heroDownloadCount", "sectionDownloadCount", "modalDownloadCount"].forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.innerText = formatted;
-      });
-    }
-
-    async function fetchRealDownloadCounter() {
-      try {
-        const res = await fetch("https://api.counterapi.dev/v1/" + COUNTER_NAMESPACE + "/" + COUNTER_KEY, { cache: "no-store" });
-        if (res.ok) { const data = await res.json(); renderDownloadCounter(data.count || 0); }
-        else renderDownloadCounter(0);
-      } catch (_e) { renderDownloadCounter(0); }
-    }
-
-    async function incrementDownloadCounter() {
-      renderDownloadCounter(totalDownloads + 1);
-      try {
-        const res = await fetch("https://api.counterapi.dev/v1/" + COUNTER_NAMESPACE + "/" + COUNTER_KEY + "/up", { cache: "no-store" });
-        if (res.ok) { const data = await res.json(); if (typeof data.count === "number") renderDownloadCounter(data.count); }
-      } catch (_e) {}
-    }
-
-    fetchRealDownloadCounter();
-    setInterval(fetchRealDownloadCounter, 15000);
-
-    // Upgraded Swipe-Up Observer (triggers both .reveal and .reveal-stagger)
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-        }
-      });
-    }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
-
+    const observer = new IntersectionObserver((entries) => { entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add("visible"); }); }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
     document.querySelectorAll(".reveal, .reveal-stagger").forEach((el) => observer.observe(el));
   </script>
 </body>
